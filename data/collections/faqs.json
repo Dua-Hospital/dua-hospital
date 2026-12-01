@@ -1,0 +1,50 @@
+[
+  {
+    "id": "how-do-i-book-an-appointment",
+    "enabled": true,
+    "order": 1,
+    "question": "How do I book an appointment?",
+    "answer": "Send us a message on WhatsApp at +92 335 8028888 with the doctor or department you need. Our front desk replies with a time.",
+    "showOnHome": true
+  },
+  {
+    "id": "what-are-the-consultation-fees",
+    "enabled": true,
+    "order": 2,
+    "question": "What are the consultation fees?",
+    "answer": "Fees depend on the doctor. Send us a message on WhatsApp and our front desk will tell you the fee before you book.",
+    "showOnHome": true
+  },
+  {
+    "id": "does-dua-hospital-have-an-emergency-department",
+    "enabled": true,
+    "order": 3,
+    "question": "Does Dua Hospital have an emergency department?",
+    "answer": "No. Dua provides outpatient care and planned deliveries, and does not run an emergency service. In an emergency, call 1122 or go to the nearest emergency department.",
+    "showOnHome": true
+  },
+  {
+    "id": "will-a-female-doctor-see-me",
+    "enabled": true,
+    "order": 4,
+    "question": "Will a female doctor see me?",
+    "answer": "Yes. Women’s health, pregnancy and deliveries are led by Dr. Zeb Riaz, a female consultant gynaecologist and obstetrician.",
+    "showOnHome": true
+  },
+  {
+    "id": "can-a-family-member-come-with-me",
+    "enabled": true,
+    "order": 5,
+    "question": "Can a family member come with me?",
+    "answer": "Yes. Every consultation is private and one-to-one, and you can bring a family member if you wish. For infertility, both partners are seen.",
+    "showOnHome": true
+  },
+  {
+    "id": "when-are-the-doctors-available",
+    "enabled": true,
+    "order": 6,
+    "question": "When are the doctors available?",
+    "answer": "Clinics run Monday to Saturday in the evenings. Each doctor’s timings are shown on their page and on the Patient Guide.",
+    "showOnHome": false
+  }
+]

@@ -1,0 +1,463 @@
+[
+  {
+    "id": "dr-zeb-riaz",
+    "slug": "dr-zeb-riaz",
+    "enabled": true,
+    "order": 1,
+    "name": "Dr. Zeb Riaz",
+    "title": "Owner & CEO, Dua Hospital",
+    "specialty": "Consultant Gynaecologist & Obstetrician",
+    "credentials": "MBBS · FCPS · MRCOG (UK)",
+    "qualifications": [
+      "MBBS, Army Medical College, Rawalpindi",
+      "FCPS (Obstetrics & Gynaecology), College of Physicians & Surgeons Pakistan",
+      "MRCOG (UK), Royal College of Obstetricians & Gynaecologists",
+      "Infertility training, Australian Infertility IVF and Genetics"
+    ],
+    "bio": "Dr. Zeb Riaz is a consultant gynaecologist and obstetrician in Multan and the Owner and CEO of Dua Hospital. She is a Fellow of the College of Physicians & Surgeons Pakistan in Obstetrics & Gynaecology (FCPS) and a Member of the Royal College of Obstetricians & Gynaecologists, UK (MRCOG), with further training in infertility and IVF. She treats infertility in both partners, cares for women through pregnancy and delivery, and manages period and hormone problems.",
+    "department": "gynaecology-obstetrics",
+    "photo": "doctor-zeb-riaz",
+    "contact": {
+      "whatsapp": "923358028888",
+      "website": "https://drzebriaz.com"
+    },
+    "social": [
+      {
+        "id": "facebook",
+        "order": 1,
+        "platform": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/drzebriaz"
+      },
+      {
+        "id": "instagram",
+        "order": 2,
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/drzebriaz/"
+      },
+      {
+        "id": "youtube",
+        "order": 3,
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@drzebriaz"
+      },
+      {
+        "id": "tiktok",
+        "order": 4,
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@drzebriaz"
+      }
+    ],
+    "conditionGroups": [
+      {
+        "id": "fertility",
+        "order": 1,
+        "name": "Fertility",
+        "conditions": [
+          {
+            "id": "female-infertility",
+            "order": 1,
+            "name": "Female infertility",
+            "detail": "Tests and treatment when pregnancy is not happening."
+          },
+          {
+            "id": "male-infertility-and-low-sperm-count",
+            "order": 2,
+            "name": "Male infertility & low sperm count",
+            "detail": "Semen tests and treatment for the husband too."
+          },
+          {
+            "id": "fertility-medicines",
+            "order": 3,
+            "name": "Fertility medicines",
+            "detail": "Medicines that help ovulation, with scan follow-up."
+          },
+          {
+            "id": "iui",
+            "order": 4,
+            "name": "IUI",
+            "detail": "A simple procedure that can help couples conceive."
+          },
+          {
+            "id": "ivf",
+            "order": 5,
+            "name": "IVF",
+            "detail": "Guidance and care through IVF with a specialist team."
+          }
+        ]
+      },
+      {
+        "id": "pregnancy",
+        "order": 2,
+        "name": "Pregnancy",
+        "conditions": [
+          {
+            "id": "pregnancy-check-ups",
+            "order": 1,
+            "name": "Pregnancy check-ups",
+            "detail": "Regular visits, scans and tests through pregnancy."
+          },
+          {
+            "id": "pregnancy-complications",
+            "order": 2,
+            "name": "Pregnancy complications",
+            "detail": "Bleeding, high BP, sugar and other concerns in pregnancy."
+          },
+          {
+            "id": "normal-delivery-and-c-section",
+            "order": 3,
+            "name": "Normal delivery & C-section",
+            "detail": "Delivery at Dua Hospital, normal or by operation."
+          }
+        ]
+      },
+      {
+        "id": "periods-and-hormones",
+        "order": 3,
+        "name": "Periods & hormones",
+        "conditions": [
+          {
+            "id": "irregular-periods",
+            "order": 1,
+            "name": "Irregular periods",
+            "detail": "Periods that come early, late or not at all."
+          },
+          {
+            "id": "period-pain",
+            "order": 2,
+            "name": "Period pain",
+            "detail": "Painful or heavy periods, and finding the cause."
+          }
+        ]
+      },
+      {
+        "id": "womens-health",
+        "order": 4,
+        "name": "Women’s health",
+        "conditions": [
+          {
+            "id": "uterine-prolapse",
+            "order": 1,
+            "name": "Uterine prolapse",
+            "detail": "A weak or dropped womb, with treatment options."
+          },
+          {
+            "id": "leucorrhoea-discharge",
+            "order": 2,
+            "name": "Leucorrhoea (discharge)",
+            "detail": "Unusual discharge, infections and their treatment."
+          },
+          {
+            "id": "urine-infection",
+            "order": 3,
+            "name": "Urine infection",
+            "detail": "Burning, frequent urine and repeat infections."
+          }
+        ]
+      }
+    ],
+    "clinics": [
+      {
+        "id": "dua-hospital",
+        "order": 1,
+        "place": "Dua Hospital",
+        "address": "First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan",
+        "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan",
+        "days": "Monday to Saturday · Sunday off",
+        "hours": {
+          "type": "seasonal",
+          "winter": "5:00 PM – 9:00 PM",
+          "summer": "6:00 PM – 10:00 PM"
+        }
+      }
+    ],
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "winter": {
+        "from": "17:00",
+        "to": "21:00"
+      },
+      "summer": {
+        "from": "18:00",
+        "to": "22:00"
+      }
+    }
+  },
+  {
+    "id": "dr-hasan-aziz",
+    "slug": "dr-hasan-aziz",
+    "enabled": true,
+    "order": 2,
+    "name": "Dr. Hasan Aziz",
+    "title": "Medical Director, Dua Hospital",
+    "specialty": "Consultant Physician & Medical Specialist",
+    "credentials": "MBBS · FCPS (Medicine)",
+    "qualifications": [
+      "MBBS, Army Medical College, Rawalpindi",
+      "FCPS (Medicine), College of Physicians & Surgeons Pakistan"
+    ],
+    "bio": "Dr. Hasan Aziz is the Medical Director of Dua Hospital and a consultant physician and medical specialist (FCPS Medicine) at Dua Hospital and Hayat Medical Center. He treats adults for everyday illness, such as fever, cough and infections, and for long-term conditions, such as diabetes and high blood pressure. If you need a surgeon or another specialist, he explains why and guides you to the right one.",
+    "department": "general-medicine",
+    "photo": "doctor-hasan-aziz",
+    "contact": {
+      "whatsapp": "923336489392",
+      "website": "https://drhasanaziz.com"
+    },
+    "social": [
+      {
+        "id": "youtube",
+        "order": 1,
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@drhasanaziz"
+      },
+      {
+        "id": "tiktok",
+        "order": 2,
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@drhasanaziz_"
+      },
+      {
+        "id": "instagram",
+        "order": 3,
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/drhasanaziz_/"
+      },
+      {
+        "id": "facebook",
+        "order": 4,
+        "platform": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/drhasanaziz"
+      },
+      {
+        "id": "linkedin",
+        "order": 5,
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/drhasanaziz/"
+      }
+    ],
+    "conditionGroups": [
+      {
+        "id": "everyday-illness",
+        "order": 1,
+        "name": "Everyday illness",
+        "conditions": [
+          {
+            "id": "fever",
+            "order": 1,
+            "name": "Fever",
+            "detail": "Fever that keeps coming back, including flu."
+          },
+          {
+            "id": "dengue",
+            "order": 2,
+            "name": "Dengue",
+            "detail": "Diagnosis, platelet checks and close follow-up."
+          },
+          {
+            "id": "allergy",
+            "order": 3,
+            "name": "Allergy",
+            "detail": "Skin, food and seasonal allergies."
+          },
+          {
+            "id": "headache",
+            "order": 4,
+            "name": "Headache",
+            "detail": "Frequent or severe headaches and migraine."
+          },
+          {
+            "id": "back-and-joint-pain",
+            "order": 5,
+            "name": "Back & joint pain",
+            "detail": "Aches, stiffness and joint pain."
+          }
+        ]
+      },
+      {
+        "id": "long-term-conditions",
+        "order": 2,
+        "name": "Long-term conditions",
+        "conditions": [
+          {
+            "id": "sugar-diabetes",
+            "order": 1,
+            "name": "Sugar (diabetes)",
+            "detail": "Sugar control, tests and checks for complications."
+          },
+          {
+            "id": "blood-pressure",
+            "order": 2,
+            "name": "Blood pressure",
+            "detail": "Finding high BP early and keeping it controlled."
+          },
+          {
+            "id": "low-blood-anaemia",
+            "order": 3,
+            "name": "Low blood (anaemia)",
+            "detail": "Weakness and tiredness from low blood."
+          },
+          {
+            "id": "obesity",
+            "order": 4,
+            "name": "Obesity",
+            "detail": "Weight, diet and the health problems it causes."
+          },
+          {
+            "id": "kidney-stones",
+            "order": 5,
+            "name": "Kidney stones",
+            "detail": "Diagnosis, pain relief and follow-up."
+          },
+          {
+            "id": "kidney-and-bladder",
+            "order": 6,
+            "name": "Kidney & bladder",
+            "detail": "Urine infections and kidney problems."
+          }
+        ]
+      },
+      {
+        "id": "heart-and-brain",
+        "order": 3,
+        "name": "Heart & brain",
+        "conditions": [
+          {
+            "id": "heart-disease",
+            "order": 1,
+            "name": "Heart disease",
+            "detail": "Chest pain, heart checks and ongoing care."
+          },
+          {
+            "id": "stroke-and-paralysis",
+            "order": 2,
+            "name": "Stroke & paralysis",
+            "detail": "Care and recovery after a stroke or facial palsy."
+          },
+          {
+            "id": "fits-epilepsy",
+            "order": 3,
+            "name": "Fits (epilepsy)",
+            "detail": "Diagnosis and medicines to control fits."
+          }
+        ]
+      },
+      {
+        "id": "stomach-and-liver",
+        "order": 4,
+        "name": "Stomach & liver",
+        "conditions": [
+          {
+            "id": "acidity",
+            "order": 1,
+            "name": "Acidity",
+            "detail": "Acidity, gas and stomach discomfort."
+          },
+          {
+            "id": "ulcer",
+            "order": 2,
+            "name": "Ulcer",
+            "detail": "Stomach and intestine ulcers."
+          },
+          {
+            "id": "jaundice",
+            "order": 3,
+            "name": "Jaundice",
+            "detail": "Yellowness from liver problems."
+          },
+          {
+            "id": "hepatitis",
+            "order": 4,
+            "name": "Hepatitis",
+            "detail": "Hepatitis B and C testing and treatment."
+          }
+        ]
+      },
+      {
+        "id": "chest",
+        "order": 5,
+        "name": "Chest",
+        "conditions": [
+          {
+            "id": "cough",
+            "order": 1,
+            "name": "Cough",
+            "detail": "Long-lasting cough and chest infections."
+          },
+          {
+            "id": "asthma",
+            "order": 2,
+            "name": "Asthma",
+            "detail": "Breathing trouble, with help using inhalers."
+          },
+          {
+            "id": "tb",
+            "order": 3,
+            "name": "TB",
+            "detail": "Diagnosis and full-course treatment of TB."
+          }
+        ]
+      }
+    ],
+    "clinics": [
+      {
+        "id": "dua-hospital",
+        "order": 1,
+        "place": "Dua Hospital",
+        "address": "First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan",
+        "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan",
+        "days": "Monday to Saturday · Sunday off",
+        "hours": {
+          "type": "fixed",
+          "label": "Evening",
+          "text": "8:00 PM – 9:30 PM"
+        }
+      },
+      {
+        "id": "hayat-medical-center",
+        "order": 2,
+        "place": "Hayat Medical Center",
+        "address": "Ground Floor, Dost Plaza, Nishtar Road, Al Rahim Colony, Multan",
+        "mapsQuery": "Dost Plaza Nishtar Road Al Rahim Colony Multan",
+        "days": "Saturday to Thursday · Friday off",
+        "hours": {
+          "type": "fixed",
+          "label": "Daytime",
+          "text": "12:00 PM – 5:00 PM"
+        }
+      }
+    ],
+    "schedule": {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "winter": {
+        "from": "20:00",
+        "to": "21:30"
+      },
+      "summer": {
+        "from": "20:00",
+        "to": "21:30"
+      }
+    }
+  }
+]

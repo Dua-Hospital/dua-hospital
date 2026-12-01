@@ -1,0 +1,26 @@
+[
+  {
+    "id": "previous-prescriptions",
+    "enabled": true,
+    "order": 1,
+    "text": "Previous prescriptions"
+  },
+  {
+    "id": "ultrasound-scan-and-test-reports",
+    "enabled": true,
+    "order": 2,
+    "text": "Ultrasound, scan and test reports"
+  },
+  {
+    "id": "the-medicines-you-take-now",
+    "enabled": true,
+    "order": 3,
+    "text": "The medicines you take now"
+  },
+  {
+    "id": "for-diabetes-your-recent-sugar-readings",
+    "enabled": true,
+    "order": 4,
+    "text": "For diabetes: your recent sugar readings"
+  }
+]

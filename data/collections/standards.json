@@ -1,0 +1,50 @@
+[
+  {
+    "id": "treated-like-family",
+    "enabled": true,
+    "order": 1,
+    "icon": "heart",
+    "title": "Treated like family",
+    "text": "Time to listen, and care that is warm as well as expert."
+  },
+  {
+    "id": "privacy-and-dignity",
+    "enabled": true,
+    "order": 2,
+    "icon": "shield",
+    "title": "Privacy and dignity",
+    "text": "Private consultations, and a female doctor for women’s care."
+  },
+  {
+    "id": "honest-plain-answers",
+    "enabled": true,
+    "order": 3,
+    "icon": "doc",
+    "title": "Honest, plain answers",
+    "text": "What we found, what it means and what happens next. No false promises."
+  },
+  {
+    "id": "a-real-reply",
+    "enabled": true,
+    "order": 4,
+    "icon": "chat",
+    "title": "A real reply",
+    "text": "Message us on WhatsApp and our front desk replies with a time."
+  },
+  {
+    "id": "timings-you-can-trust",
+    "enabled": true,
+    "order": 5,
+    "icon": "clock",
+    "title": "Timings you can trust",
+    "text": "Every doctor’s timings are kept up to date on this website."
+  },
+  {
+    "id": "specialist-expertise",
+    "enabled": true,
+    "order": 6,
+    "icon": "stetho",
+    "title": "Specialist expertise",
+    "text": "Consultants trained in Pakistan and the UK, with their qualifications shown."
+  }
+]

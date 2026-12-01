@@ -1,0 +1,9 @@
+{
+  "title": "We couldn’t find that page.",
+  "text": "The page may have moved. Try our departments or doctors, or message us and we’ll help.",
+  "links": [
+    { "id": "departments", "enabled": true, "order": 1, "label": "Departments", "href": "/departments/" },
+    { "id": "doctors", "enabled": true, "order": 2, "label": "Find a Doctor", "href": "/doctors/" }
+  ],
+  "cta": "Ask on WhatsApp"
+}

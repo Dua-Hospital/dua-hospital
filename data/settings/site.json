@@ -1,0 +1,83 @@
+{
+  "name": "Dua Hospital",
+  "tagline": "Caring hands for every stage",
+  "description": "A family hospital in Garden Town, Multan, for women’s health and pregnancy, deliveries, newborn and children’s care, and medicine for adults.",
+  "url": "https://duahospital.pk",
+  "locale": "en_PK",
+  "address": {
+    "full": "First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan",
+    "street": "First Floor, Bank Plaza, Sher Shah Road, Garden Town",
+    "short": "Bank Plaza, Sher Shah Road",
+    "area": "Garden Town",
+    "city": "Multan",
+    "region": "Punjab",
+    "country": "PK",
+    "landmark": "Near Shell petrol pump, opposite Taunsa Street",
+    "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan"
+  },
+  "contact": {
+    "phoneDisplay": "+92 335 8028888",
+    "phoneTel": "+923358028888",
+    "whatsapp": "923358028888",
+    "emergencyNumber": "1122"
+  },
+  "hours": {
+    "building": "Open 24 hours, except public holidays",
+    "clinicDays": "Monday to Saturday",
+    "operations": "Outpatient (OPD) services and planned deliveries. No emergency service.",
+    "holidayNote": "On public holidays timings can change. Send a message before you come.",
+    "summerMonths": [4, 5, 6, 7, 8, 9]
+  },
+  "announcement": {
+    "enabled": true,
+    "text": "Outpatient care and planned deliveries",
+    "highlight": "Emergencies: call {emergency}"
+  },
+  "social": {
+    "handle": "@duahospitalmultan",
+    "links": [
+      { "id": "facebook", "enabled": true, "order": 1, "platform": "facebook", "label": "Facebook", "url": "https://www.facebook.com/duahospitalmultan" },
+      { "id": "instagram", "enabled": true, "order": 2, "platform": "instagram", "label": "Instagram", "url": "https://www.instagram.com/duahospitalmultan/" },
+      { "id": "youtube", "enabled": true, "order": 3, "platform": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@duahospitalmultan" },
+      { "id": "tiktok", "enabled": true, "order": 4, "platform": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@duahospitalmultan" }
+    ]
+  },
+  "navigation": {
+    "main": [
+      { "id": "about", "enabled": true, "order": 1, "label": "About Us", "href": "/about-us/" },
+      { "id": "departments", "enabled": true, "order": 2, "label": "Departments", "href": "/departments/", "megaMenu": true },
+      { "id": "doctors", "enabled": true, "order": 3, "label": "Find a Doctor", "href": "/doctors/" },
+      { "id": "patient-guide", "enabled": true, "order": 4, "label": "Patient Guide", "href": "/patient-guide/" },
+      { "id": "contact", "enabled": true, "order": 5, "label": "Contact Us", "href": "/contact-us/" }
+    ],
+    "footer": [
+      { "id": "home", "enabled": true, "order": 1, "label": "Home", "href": "/" },
+      { "id": "about", "enabled": true, "order": 2, "label": "About Us", "href": "/about-us/" },
+      { "id": "doctors", "enabled": true, "order": 3, "label": "Find a Doctor", "href": "/doctors/" },
+      { "id": "patient-guide", "enabled": true, "order": 4, "label": "Patient Guide", "href": "/patient-guide/" },
+      { "id": "contact", "enabled": true, "order": 5, "label": "Contact Us", "href": "/contact-us/" },
+      { "id": "privacy", "enabled": true, "order": 6, "label": "Privacy & Terms", "href": "/privacy-and-terms/" }
+    ]
+  },
+  "whatsappMessages": {
+    "default": "Assalam o Alaikum. I’d like to book an appointment at Dua Hospital.",
+    "notSure": "Assalam o Alaikum. I’m not sure which doctor I need. Can you help?",
+    "notSureDepartment": "Assalam o Alaikum. I’m not sure which department I need. Can you help?",
+    "department": "Assalam o Alaikum. I’d like to book an appointment in {department} at Dua Hospital.",
+    "doctor": "Assalam o Alaikum. I'd like to book an appointment with {doctor}.",
+    "delivery": "Assalam o Alaikum. I’d like to plan my delivery at Dua Hospital."
+  },
+  "cta": {
+    "title": "Care for your whole family, in one place.",
+    "text": "Tell us who needs care and we’ll find the right doctor and a time that suits you."
+  },
+  "seo": {
+    "titleTemplate": "%s | Dua Hospital, Multan",
+    "defaultTitle": "Dua Hospital, Multan · Caring hands for every stage",
+    "medicalSpecialties": ["Obstetric", "Gynecologic", "Pediatric", "InternalMedicine"],
+    "themeColor": "#074EA2"
+  },
+  "legal": {
+    "lastUpdated": "25 November 2026"
+  }
+}

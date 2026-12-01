@@ -1,0 +1,30 @@
+[
+  {
+    "id": "care-under-one-roof",
+    "enabled": true,
+    "order": 1,
+    "title": "Care under one roof",
+    "text": "The specialists a family needs, in one place, growing as your needs grow."
+  },
+  {
+    "id": "easy-to-reach",
+    "enabled": true,
+    "order": 2,
+    "title": "Easy to reach",
+    "text": "Clear timings, one number, and a direct reply on WhatsApp."
+  },
+  {
+    "id": "clear-at-every-step",
+    "enabled": true,
+    "order": 3,
+    "title": "Clear at every step",
+    "text": "You leave knowing what was found and what happens next."
+  },
+  {
+    "id": "respect-and-privacy",
+    "enabled": true,
+    "order": 4,
+    "title": "Respect and privacy",
+    "text": "Women’s care led by women, and privacy in every consultation."
+  }
+]

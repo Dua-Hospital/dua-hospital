@@ -1,0 +1,23 @@
+{
+  "seo": {
+    "title": "Contact Us: WhatsApp, phone and directions",
+    "description": "Contact Dua Hospital on WhatsApp or phone at {phone}. {address}, {landmark}."
+  },
+  "hero": {
+    "label": "Get in touch",
+    "title": "We’re one message away.",
+    "lede": "Book, ask a question, or find your way to us. For emergencies, call {emergency}.",
+    "photo": "reception"
+  },
+  "ways": [
+    { "id": "whatsapp", "enabled": true, "order": 1, "icon": "chat", "title": "WhatsApp", "text": "The quickest way to book. Our front desk replies with a time." },
+    { "id": "phone", "enabled": true, "order": 2, "icon": "phone", "title": "Phone", "text": "{phone}" },
+    { "id": "visit", "enabled": true, "order": 3, "icon": "pin", "title": "Visit", "text": "{address}. {landmark}." },
+    { "id": "hours", "enabled": true, "order": 4, "icon": "clock", "title": "Hours", "text": "Clinics {clinicDays}, evenings. Staff with admitted patients round the clock." }
+  ],
+  "follow": {
+    "enabled": true,
+    "title": "Follow {hospital}",
+    "text": "Health tips, hospital news and updates from our team on {platforms}."
+  }
+}

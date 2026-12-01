@@ -1,0 +1,148 @@
+[
+  {
+    "id": "hero-care",
+    "enabled": true,
+    "order": 1,
+    "src": "https://images.unsplash.com/photo-1470116945706-e6bf5d5a53ca?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A newborn baby holding an adult’s finger",
+    "stock": true,
+    "focus": "55% 50%"
+  },
+  {
+    "id": "reception",
+    "enabled": true,
+    "order": 2,
+    "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Hospital reception desk",
+    "stock": true
+  },
+  {
+    "id": "pregnancy",
+    "enabled": true,
+    "order": 3,
+    "src": "https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?auto=format&fit=crop&w=1600&q=80",
+    "alt": "An expecting mother with her hands on her bump",
+    "stock": true
+  },
+  {
+    "id": "newborn-feet",
+    "enabled": true,
+    "order": 4,
+    "src": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A newborn baby’s feet in a soft blanket",
+    "stock": true
+  },
+  {
+    "id": "newborn-sleeping",
+    "enabled": true,
+    "order": 5,
+    "src": "https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A newborn baby sleeping",
+    "stock": true
+  },
+  {
+    "id": "child",
+    "enabled": true,
+    "order": 6,
+    "src": "https://images.unsplash.com/photo-1763294905838-f413b1423192?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A stethoscope held to a teddy bear’s chest",
+    "stock": true,
+    "focus": "45% 50%"
+  },
+  {
+    "id": "family",
+    "enabled": true,
+    "order": 7,
+    "src": "https://images.unsplash.com/photo-1694069475318-e47ccb21a898?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A younger hand holding an older person’s hand",
+    "stock": true,
+    "focus": "50% 45%"
+  },
+  {
+    "id": "stethoscope",
+    "enabled": true,
+    "order": 8,
+    "src": "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A stethoscope on a light background",
+    "stock": true
+  },
+  {
+    "id": "consult-room",
+    "enabled": true,
+    "order": 9,
+    "src": "https://images.unsplash.com/photo-1665231795856-769fb08a90bc?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A quiet consultation room with an examination bed",
+    "stock": true
+  },
+  {
+    "id": "ward",
+    "enabled": true,
+    "order": 10,
+    "src": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A clean, bright patient ward",
+    "stock": true
+  },
+  {
+    "id": "nurse",
+    "enabled": true,
+    "order": 11,
+    "src": "https://images.unsplash.com/photo-1706799191377-96a80beaee24?auto=format&fit=crop&w=1600&q=80",
+    "alt": "A member of the nursing team in scrubs, holding a stethoscope",
+    "stock": true,
+    "focus": "20% 50%"
+  },
+  {
+    "id": "zeb-clinic",
+    "enabled": true,
+    "order": 12,
+    "src": "/images/team/dr-zeb-riaz-clinic.webp",
+    "alt": "Dr. Zeb Riaz in her clinic at Dua Hospital",
+    "stock": false,
+    "focus": "58% 30%"
+  },
+  {
+    "id": "zeb-portrait",
+    "enabled": true,
+    "order": 13,
+    "src": "/images/team/dr-zeb-riaz-portrait.webp",
+    "alt": "Dr. Zeb Riaz, consultant gynaecologist and obstetrician",
+    "stock": false,
+    "focus": "55% 25%"
+  },
+  {
+    "id": "hasan-clinic",
+    "enabled": true,
+    "order": 14,
+    "src": "/images/team/dr-hasan-aziz-clinic.jpg",
+    "alt": "Dr. Hasan Aziz, consultant physician",
+    "stock": false,
+    "focus": "58% 25%"
+  },
+  {
+    "id": "hasan-portrait",
+    "enabled": true,
+    "order": 15,
+    "src": "/images/team/dr-hasan-aziz-portrait.jpg",
+    "alt": "Dr. Hasan Aziz, Medical Director",
+    "stock": false,
+    "focus": "58% 25%"
+  },
+  {
+    "id": "doctor-zeb-riaz",
+    "enabled": true,
+    "order": 16,
+    "src": "/images/doctors/dr-zeb-riaz.jpg",
+    "alt": "Dr. Zeb Riaz",
+    "stock": false,
+    "focus": "50% 18%"
+  },
+  {
+    "id": "doctor-hasan-aziz",
+    "enabled": true,
+    "order": 17,
+    "src": "/images/doctors/dr-hasan-aziz.jpg",
+    "alt": "Dr. Hasan Aziz",
+    "stock": false,
+    "focus": "50% 18%"
+  }
+]

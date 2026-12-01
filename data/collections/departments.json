@@ -1,0 +1,262 @@
+[
+  {
+    "id": "gynaecology-obstetrics",
+    "slug": "gynaecology-obstetrics",
+    "enabled": true,
+    "order": 1,
+    "name": "Gynaecology & Obstetrics",
+    "summary": "Fertility, pregnancy and women’s health, with a female consultant.",
+    "intro": "From trying to conceive to your baby’s first week, and everyday women’s health concerns, you are seen by a female consultant trained in Pakistan and the UK, in a private one-to-one consultation.",
+    "audiences": [
+      "women"
+    ],
+    "photo": "pregnancy",
+    "services": [
+      {
+        "id": "fertility",
+        "order": 1,
+        "name": "Fertility",
+        "detail": "Female and male infertility, fertility medicines, IUI and IVF."
+      },
+      {
+        "id": "pregnancy-care",
+        "order": 2,
+        "name": "Pregnancy care",
+        "detail": "Regular check-ups, scans and tests, and care for complications such as bleeding, high BP or sugar."
+      },
+      {
+        "id": "delivery",
+        "order": 3,
+        "name": "Delivery",
+        "detail": "Normal delivery or C-section at Dua Hospital, planned with you."
+      },
+      {
+        "id": "periods-and-hormones",
+        "order": 4,
+        "name": "Periods & hormones",
+        "detail": "Irregular, painful or heavy periods, and finding the cause."
+      },
+      {
+        "id": "womens-health",
+        "order": 5,
+        "name": "Women’s health",
+        "detail": "Uterine prolapse, leucorrhoea (discharge) and urine infections."
+      }
+    ],
+    "doctors": [
+      "dr-zeb-riaz"
+    ],
+    "faqs": [
+      {
+        "id": "is-the-gynaecologist-a-woman",
+        "order": 1,
+        "question": "Is the gynaecologist a woman?",
+        "answer": "Yes. The department is led by Dr. Zeb Riaz, a female consultant gynaecologist and obstetrician (MRCOG, UK)."
+      },
+      {
+        "id": "can-my-husband-come-too",
+        "order": 2,
+        "question": "Can my husband come too?",
+        "answer": "Yes. For infertility both partners are seen, and Dr. Zeb Riaz also treats male infertility."
+      }
+    ],
+    "seo": {
+      "title": "Gynaecologist in Multan, female consultant",
+      "description": "Female consultant gynaecologist and obstetrician in Garden Town, Multan. Pregnancy care, periods, infections, prolapse, infertility, IUI and IVF. Book on WhatsApp."
+    }
+  },
+  {
+    "id": "maternity",
+    "slug": "maternity",
+    "enabled": true,
+    "order": 2,
+    "name": "Maternity & Delivery",
+    "summary": "Normal deliveries and C-sections, planned with you.",
+    "intro": "Your delivery is planned with you in advance, by the same team that cared for you in pregnancy. While you are admitted, staff are with you round the clock.",
+    "audiences": [
+      "women",
+      "children"
+    ],
+    "photo": "newborn-sleeping",
+    "services": [
+      {
+        "id": "normal-delivery",
+        "order": 1,
+        "name": "Normal delivery",
+        "detail": "Planned with you, with your consultant and the delivery team."
+      },
+      {
+        "id": "c-section",
+        "order": 2,
+        "name": "C-section",
+        "detail": "Planned or when needed, explained to you and your family first."
+      },
+      {
+        "id": "care-after-delivery",
+        "order": 3,
+        "name": "Care after delivery",
+        "detail": "Staff with you and your baby round the clock while you are admitted."
+      },
+      {
+        "id": "well-baby-nursery",
+        "order": 4,
+        "name": "Well baby nursery",
+        "detail": "Care for your healthy newborn in the first days."
+      }
+    ],
+    "doctors": [
+      "dr-zeb-riaz"
+    ],
+    "team": "Nursing and delivery team, on duty round the clock for admitted mothers.",
+    "faqs": [
+      {
+        "id": "can-i-plan-my-delivery-date",
+        "order": 1,
+        "question": "Can I plan my delivery date?",
+        "answer": "Yes. Deliveries at Dua are planned with you in advance. Talk to your consultant during your pregnancy check-ups."
+      },
+      {
+        "id": "is-there-a-nicu",
+        "order": 2,
+        "question": "Is there a NICU?",
+        "answer": "No. Dua has a well baby nursery for healthy newborns. If a baby needs intensive care, we refer you to a hospital with a NICU."
+      }
+    ],
+    "seo": {
+      "title": "Normal delivery and C-section in Multan",
+      "description": "Planned normal deliveries and C-sections in Garden Town, Multan, with a female consultant, staff round the clock and a well baby nursery."
+    }
+  },
+  {
+    "id": "well-baby-nursery",
+    "slug": "well-baby-nursery",
+    "enabled": true,
+    "order": 3,
+    "name": "Well Baby Nursery",
+    "summary": "Care for healthy newborns in their first days.",
+    "intro": "After delivery, our nursery team looks after your healthy newborn close to you, so you can rest and recover.",
+    "audiences": [
+      "children"
+    ],
+    "photo": "newborn-feet",
+    "services": [
+      {
+        "id": "newborn-care",
+        "order": 1,
+        "name": "Newborn care",
+        "detail": "Care for your healthy baby in the first days after delivery."
+      },
+      {
+        "id": "close-to-mother",
+        "order": 2,
+        "name": "Close to mother",
+        "detail": "Your baby is looked after close to you while you recover."
+      }
+    ],
+    "doctors": [],
+    "team": "Nursery team, with every delivery.",
+    "faqs": [],
+    "seo": {
+      "title": "Well baby nursery in Multan",
+      "description": "Well baby nursery at Dua Hospital, Garden Town, Multan. Care for healthy newborns after delivery."
+    }
+  },
+  {
+    "id": "paediatrics",
+    "slug": "paediatrics",
+    "enabled": true,
+    "order": 4,
+    "name": "Paediatrics",
+    "summary": "Everyday illness in babies and children.",
+    "intro": "Care for babies and growing children, from fevers and coughs to stomach upsets.",
+    "audiences": [
+      "children"
+    ],
+    "photo": "child",
+    "services": [
+      {
+        "id": "fever-and-infections",
+        "order": 1,
+        "name": "Fever and infections",
+        "detail": "Common childhood illnesses, assessed and explained."
+      },
+      {
+        "id": "coughs-and-colds",
+        "order": 2,
+        "name": "Coughs and colds",
+        "detail": "Chest and breathing complaints in children."
+      },
+      {
+        "id": "stomach-upsets",
+        "order": 3,
+        "name": "Stomach upsets",
+        "detail": "Diarrhoea, vomiting and tummy pain."
+      }
+    ],
+    "doctors": [],
+    "faqs": [],
+    "seo": {
+      "title": "Child specialist care in Multan",
+      "description": "Paediatric care for babies and children at Dua Hospital, Garden Town, Multan. Ask on WhatsApp for clinic timings."
+    }
+  },
+  {
+    "id": "general-medicine",
+    "slug": "general-medicine",
+    "enabled": true,
+    "order": 5,
+    "name": "General Medicine",
+    "summary": "Medicine for adults: everyday illness and long-term conditions.",
+    "intro": "For everyday illness and long-term conditions in adults, you are seen by a consultant physician who explains your treatment plainly.",
+    "audiences": [
+      "adults"
+    ],
+    "photo": "stethoscope",
+    "services": [
+      {
+        "id": "everyday-illness",
+        "order": 1,
+        "name": "Everyday illness",
+        "detail": "Fever, flu, dengue, allergy, headache and migraine, back and joint pain."
+      },
+      {
+        "id": "long-term-conditions",
+        "order": 2,
+        "name": "Long-term conditions",
+        "detail": "Diabetes, blood pressure, anaemia, obesity, kidney stones, kidney and bladder problems."
+      },
+      {
+        "id": "heart-and-brain",
+        "order": 3,
+        "name": "Heart & brain",
+        "detail": "Heart disease, stroke and paralysis, fits (epilepsy)."
+      },
+      {
+        "id": "stomach-and-liver",
+        "order": 4,
+        "name": "Stomach & liver",
+        "detail": "Acidity, ulcers, jaundice, and hepatitis B and C."
+      },
+      {
+        "id": "chest",
+        "order": 5,
+        "name": "Chest",
+        "detail": "Long-lasting cough, asthma and TB."
+      },
+      {
+        "id": "the-right-specialist",
+        "order": 6,
+        "name": "The right specialist",
+        "detail": "If you need a surgeon or another specialist, the doctor explains why and guides you to the right one."
+      }
+    ],
+    "doctors": [
+      "dr-hasan-aziz"
+    ],
+    "faqs": [],
+    "seo": {
+      "title": "Medical specialist (physician) in Multan",
+      "description": "Consultant physician in Garden Town, Multan, for fever, diabetes, blood pressure, heart, kidney, chest and stomach problems. Book on WhatsApp."
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "seo": {
+    "title": "{doctor}, {specialty}",
+    "description": "{doctor} ({credentials}), {specialty} at {hospital}, Garden Town, Multan. Clinic timings and booking on WhatsApp."
+  },
+  "breadcrumb": "Find a Doctor",
+  "aboutTitle": "About",
+  "clinicsTitle": "Clinic timings",
+  "qualificationsTitle": "Qualifications",
+  "conditionsTitle": "What {doctorShort} treats",
+  "conditionsNote": "Don’t see your problem? Ask on WhatsApp. If it’s not for {doctor}, we’ll tell you who to see.",
+  "followTitle": "Follow {doctor}",
+  "cta": {
+    "title": "Book with {doctor}",
+    "text": "Send a WhatsApp message and our front desk will reply with a time that suits you."
+  }
+}

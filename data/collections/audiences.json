@@ -1,0 +1,23 @@
+[
+  {
+    "id": "women",
+    "enabled": true,
+    "order": 1,
+    "label": "Women",
+    "line": "Pregnancy, birth and women’s health"
+  },
+  {
+    "id": "children",
+    "enabled": true,
+    "order": 2,
+    "label": "Children",
+    "line": "Newborns, babies and growing children"
+  },
+  {
+    "id": "adults",
+    "enabled": true,
+    "order": 3,
+    "label": "Adults",
+    "line": "Everyday illness and long-term conditions"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "message-us",
+    "enabled": true,
+    "order": 1,
+    "title": "Message us",
+    "text": "Send a WhatsApp message saying which doctor or department you need."
+  },
+  {
+    "id": "get-a-time",
+    "enabled": true,
+    "order": 2,
+    "title": "Get a time",
+    "text": "Our front desk replies with an appointment time that suits you."
+  },
+  {
+    "id": "visit-dua",
+    "enabled": true,
+    "order": 3,
+    "title": "Visit Dua",
+    "text": "First floor, Bank Plaza, Sher Shah Road. Bring any previous reports and medicines."
+  },
+  {
+    "id": "leave-with-a-plan",
+    "enabled": true,
+    "order": 4,
+    "title": "Leave with a plan",
+    "text": "Your doctor explains what was found and what happens next."
+  }
+]

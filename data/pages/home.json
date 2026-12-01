@@ -1,0 +1,76 @@
+{
+  "seo": {
+    "title": "Dua Hospital, Multan · Caring hands for every stage",
+    "description": "Family hospital in Garden Town, Multan. Female gynaecologist, pregnancy care, normal delivery and C-section, newborn and children’s care, and adult medicine. Book on WhatsApp."
+  },
+  "hero": {
+    "titleLines": ["Caring hands", "for every"],
+    "titleAccent": "stage of life.",
+    "lede": "Dua Hospital is a family hospital in Garden Town, Multan. Women’s health and pregnancy, safe deliveries, care for newborns and children, and medicine for adults, all under one roof.",
+    "photo": "hero-care",
+    "secondaryCta": { "label": "Explore our care", "href": "/departments/" },
+    "facts": [
+      { "id": "clinics", "enabled": true, "order": 1, "icon": "clock", "title": "Clinics Monday to Saturday", "detail": "Evenings, from 5:00 PM" },
+      { "id": "admitted", "enabled": true, "order": 2, "icon": "people", "title": "Staff with admitted patients", "detail": "Round the clock" },
+      { "id": "location", "enabled": true, "order": 3, "icon": "pin", "title": "{addressShort}", "detail": "{landmark}" }
+    ]
+  },
+  "audienceLinks": {
+    "label": "Find care for",
+    "itemTitle": "Care for {audience}"
+  },
+  "mission": {
+    "label": "Why we exist",
+    "prefix": "Our mission is",
+    "visionTitle": "Our vision",
+    "goalsTitle": "What we work towards"
+  },
+  "departments": {
+    "label": "What we serve",
+    "title": "Our departments",
+    "text": "Every department at Dua and what it treats. Choose who the care is for, or open a department to see its doctors and timings."
+  },
+  "featured": {
+    "enabled": true,
+    "department": "maternity",
+    "photo": "newborn-sleeping",
+    "label": "Featured · Birth at Dua",
+    "title": "From your first check-up to your baby’s first days.",
+    "text": "One team cares for you through pregnancy, delivery and the days after, so you always know who is looking after you and your baby.",
+    "points": [
+      { "id": "pregnancy", "enabled": true, "order": 1, "strong": "Pregnancy care", "text": "with a female, UK-qualified consultant" },
+      { "id": "delivery", "enabled": true, "order": 2, "strong": "Normal delivery or C-section,", "text": "planned with you in advance" },
+      { "id": "staff", "enabled": true, "order": 3, "strong": "Staff with you round the clock", "text": "while you are admitted" },
+      { "id": "nursery", "enabled": true, "order": 4, "strong": "A well baby nursery", "text": "for your newborn’s first days" }
+    ],
+    "cta": { "label": "Plan your delivery", "whatsappMessage": "delivery" },
+    "link": { "label": "About maternity care" }
+  },
+  "standards": {
+    "label": "How we serve",
+    "title": "What you can expect, every visit",
+    "text": "Our values, written as promises you can hold us to."
+  },
+  "team": {
+    "label": "Who serves you",
+    "title": "One team, around your family",
+    "text": "Consultants, nurses, the delivery and nursery teams, and the front desk who answer your messages. Every person here is part of your care.",
+    "photos": ["zeb-clinic", "hasan-clinic", "nurse", "reception"],
+    "consultantsTitle": "Our consultants"
+  },
+  "visit": {
+    "label": "Your visit",
+    "title": "Four simple steps",
+    "text": "No forms and no waiting on hold. Most families book in one message.",
+    "booking": {
+      "title": "Ready to book your visit?",
+      "text": "Message our front desk on WhatsApp and we’ll reply with a time that suits you."
+    }
+  },
+  "faqs": {
+    "label": "Questions families ask",
+    "title": "Before you visit",
+    "more": "More answers in the",
+    "moreLink": { "label": "Patient Guide", "href": "/patient-guide/" }
+  }
+}

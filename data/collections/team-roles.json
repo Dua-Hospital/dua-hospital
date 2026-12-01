@@ -1,0 +1,30 @@
+[
+  {
+    "id": "consultants",
+    "enabled": true,
+    "order": 1,
+    "title": "Consultants",
+    "text": "Specialist doctors, by department"
+  },
+  {
+    "id": "nursing-and-delivery",
+    "enabled": true,
+    "order": 2,
+    "title": "Nursing & delivery",
+    "text": "With admitted mothers, day and night"
+  },
+  {
+    "id": "nursery-team",
+    "enabled": true,
+    "order": 3,
+    "title": "Nursery team",
+    "text": "Care for newborns after delivery"
+  },
+  {
+    "id": "front-desk",
+    "enabled": true,
+    "order": 4,
+    "title": "Front desk",
+    "text": "Answers your WhatsApp messages and calls"
+  }
+]

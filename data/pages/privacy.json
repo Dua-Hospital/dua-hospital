@@ -1,0 +1,94 @@
+{
+  "seo": {
+    "title": "Privacy & terms",
+    "description": "How Dua Hospital handles visitor data, cookies and website use, the medical disclaimer, and terms of using this website."
+  },
+  "title": "Privacy & terms",
+  "updatedLabel": "Last updated: {date}",
+  "notices": [
+    { "id": "medical-disclaimer", "enabled": true, "order": 1, "text": "**Medical disclaimer.** The information on this website is general and is not a substitute for a consultation with a doctor. It does not diagnose or treat any condition. For any health concern, book a consultation or speak to a qualified doctor." },
+    { "id": "emergencies", "enabled": true, "order": 2, "text": "**Emergencies:** {operations} If you have chest pain, severe bleeding, trouble breathing, fainting, or a baby who is moving less, call **{emergency}** or go to the nearest emergency service now. Do not wait for a WhatsApp reply." }
+  ],
+  "sections": [
+    {
+      "id": "who-we-are", "enabled": true, "order": 1, "heading": "Who we are",
+      "blocks": [
+        { "type": "paragraph", "text": "This website is run by {hospital}, {address}. You can contact us on WhatsApp at [{phone}]({whatsappUrl})." }
+      ]
+    },
+    {
+      "id": "information-we-collect", "enabled": true, "order": 2, "heading": "Information we collect",
+      "blocks": [
+        { "type": "paragraph", "text": "We do not ask you to fill in forms, create an account, or upload medical records on this website. Booking is done on WhatsApp, where you choose what to send. Anything you send us on WhatsApp is handled under WhatsApp’s own terms and the way the hospital keeps patient information." },
+        { "type": "paragraph", "text": "When you visit this site, our analytics service records anonymous usage information, such as the pages you view, the device type, approximate location at city level, and taps on the WhatsApp and Call buttons. This helps us understand which doctor pages are useful. We do not use it to identify you." }
+      ]
+    },
+    {
+      "id": "analytics-and-cookies", "enabled": true, "order": 3, "heading": "Analytics and cookies",
+      "blocks": [
+        { "type": "paragraph", "text": "We use Google Analytics 4 to measure visits. Google Analytics sets cookies on your device for this purpose. You can block or delete cookies in your browser settings, and you can use a browser add-on that blocks Google Analytics. The site works normally if you do." }
+      ]
+    },
+    {
+      "id": "how-we-use-information", "enabled": true, "order": 4, "heading": "How we use information",
+      "blocks": [
+        { "type": "list", "items": [
+          "To show the hospital and doctor information you are looking for.",
+          "To understand which pages and buttons people use, so we can improve the site.",
+          "To respond to your WhatsApp messages and arrange appointments."
+        ] },
+        { "type": "paragraph", "text": "We do not sell your information, and we do not use it for advertising." }
+      ]
+    },
+    {
+      "id": "medical-information", "enabled": true, "order": 5, "heading": "Medical information",
+      "blocks": [
+        { "type": "paragraph", "text": "Anything you tell us about your health, on WhatsApp or during a visit, is confidential and is kept in line with the hospital’s patient record practices. Please do not send medical reports or images to the public social media accounts. Use WhatsApp to the clinic number above." }
+      ]
+    },
+    {
+      "id": "links", "enabled": true, "order": 6, "heading": "Links to other websites",
+      "blocks": [
+        { "type": "paragraph", "text": "This site links to WhatsApp, social media accounts, and the personal websites of our doctors. Those services have their own privacy policies, and we are not responsible for them." }
+      ]
+    },
+    {
+      "id": "terms", "enabled": true, "order": 7, "heading": "Terms of using this website",
+      "blocks": [
+        { "type": "list", "items": [
+          "You may read, print, and share this website for personal use.",
+          "You may not copy the hospital or doctor content for commercial use, or change it to mislead patients.",
+          "Doctor availability, timings, and fees can change. Always confirm on WhatsApp before you travel to the clinic.",
+          "Consultation fees are not shown on this site. Ask the clinic when you book.",
+          "Public holidays can change the timings. Send a message before you come.",
+          "We try to keep information accurate, but we do not guarantee that every detail is up to date."
+        ] }
+      ]
+    },
+    {
+      "id": "limits", "enabled": true, "order": 8, "heading": "Limits of responsibility",
+      "blocks": [
+        { "type": "paragraph", "text": "{hospital} is not liable for any loss caused by relying on information on this website. Nothing in these terms limits liability that cannot legally be limited." }
+      ]
+    },
+    {
+      "id": "your-rights", "enabled": true, "order": 9, "heading": "Your rights",
+      "blocks": [
+        { "type": "paragraph", "text": "You can ask us what information we hold about you, and you can ask us to correct or delete it, by messaging us on WhatsApp at [{phone}]({whatsappUrl})." }
+      ]
+    },
+    {
+      "id": "changes", "enabled": true, "order": 10, "heading": "Changes to this page",
+      "blocks": [
+        { "type": "paragraph", "text": "We may update this page. The date at the top shows when it last changed. Continued use of the site means you accept the updated version." }
+      ]
+    },
+    {
+      "id": "governing-law", "enabled": true, "order": 11, "heading": "Governing law",
+      "blocks": [
+        { "type": "paragraph", "text": "These terms are governed by the laws of Pakistan. Disputes are subject to the courts of Multan." }
+      ]
+    }
+  ],
+  "backLink": { "label": "Back to home", "href": "/" }
+}

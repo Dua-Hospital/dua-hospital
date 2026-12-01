@@ -1,0 +1,20 @@
+{
+  "seo": {
+    "title": "Departments: gynaecology, maternity, children and medicine",
+    "description": "All departments at Dua Hospital, Multan: {departments}."
+  },
+  "hero": {
+    "label": "What we serve",
+    "title": "Care for every stage, in one place.",
+    "lede": "Every department at Dua Hospital, what each one treats, and who leads it. Filter by who the care is for.",
+    "cta": { "label": "Not sure? Ask us", "whatsappMessage": "notSureDepartment" }
+  },
+  "browse": {
+    "label": "Browse",
+    "title": "Explore each department"
+  },
+  "cta": {
+    "title": "Not sure which department you need?",
+    "text": "Tell us what’s wrong on WhatsApp and our front desk will point you to the right doctor."
+  }
+}

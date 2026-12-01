@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "label": "Department",
+    "cta": "Book on WhatsApp"
+  },
+  "services": {
+    "label": "What we offer",
+    "title": "Services"
+  },
+  "conditions": {
+    "label": "Conditions",
+    "title": "What we treat",
+    "text": "Every condition {doctors} treats, grouped so you can find yours quickly."
+  },
+  "careTeam": {
+    "label": "Who cares for you",
+    "titleOne": "Your consultant",
+    "titleMany": "Your consultants",
+    "titleNone": "Your care team",
+    "timings": "Monday to Saturday, {timings}",
+    "winterSuffix": " (winter)",
+    "teamTitle": "Team",
+    "noDoctorTitle": "Clinic timings",
+    "noDoctorText": "Send us a message on WhatsApp and our front desk will tell you the next available time."
+  },
+  "faqs": {
+    "label": "Questions",
+    "title": "Good to ask"
+  },
+  "related": {
+    "label": "Also at Dua",
+    "title": "Other departments"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "Patient Guide: booking, timings and what to bring",
+    "description": "How to book at Dua Hospital, Multan, clinic timings, what to bring to your appointment, emergencies, and answers to common questions."
+  },
+  "hero": {
+    "label": "Before you visit",
+    "title": "Everything you need for your visit.",
+    "lede": "How to book, when the doctors are in, what to bring, and what to do in an emergency.",
+    "photo": "consult-room"
+  },
+  "booking": {
+    "label": "Booking",
+    "title": "How to book",
+    "text": "Most families book in one WhatsApp message. No forms, no waiting on hold."
+  },
+  "checklist": {
+    "label": "Checklist",
+    "title": "What to bring",
+    "text": "Bringing these helps your doctor understand your history quickly."
+  },
+  "emergency": {
+    "enabled": true,
+    "title": "In an emergency, call {emergency}",
+    "text": "Dua provides outpatient care and planned deliveries, and does not run an emergency service. For chest pain, severe bleeding, trouble breathing, fainting, or a baby who is moving less, call {emergency} or go to the nearest emergency department now. Do not wait for a WhatsApp reply.",
+    "button": "Call {emergency}"
+  },
+  "faqs": {
+    "label": "Questions families ask",
+    "title": "Frequently asked questions"
+  }
+}

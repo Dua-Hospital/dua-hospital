@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "About Us: our mission, vision and team",
+    "description": "Dua Hospital is a family hospital in Garden Town, Multan. Our mission, vision, goals, the standards of care we keep, and the team who serve you."
+  },
+  "hero": {
+    "label": "About Dua Hospital",
+    "title": "A family hospital, built around every stage of life.",
+    "lede": "Dua Hospital brings care for women, newborns, children and adults together under one roof in Garden Town, Multan. One team, one number, and care you can understand.",
+    "photo": "family",
+    "secondaryCta": { "label": "See our departments", "href": "/departments/" }
+  },
+  "mission": {
+    "label": "Our mission",
+    "visionTitle": "Our vision",
+    "goalsTitle": "Our goals"
+  },
+  "departments": {
+    "label": "What we serve",
+    "title": "Care for the whole family",
+    "textOne": "{count} department today, with more to come as our families’ needs grow.",
+    "textMany": "{count} departments today, with more to come as our families’ needs grow."
+  },
+  "standards": {
+    "label": "How we serve",
+    "title": "Our standards of care",
+    "text": "Our values, written as promises you can hold us to on every visit."
+  },
+  "team": {
+    "label": "Our people",
+    "title": "The team who serve you",
+    "text": "Leadership, consultants, nursing, delivery and nursery staff, and the front desk.",
+    "photos": ["zeb-portrait", "hasan-portrait", "nurse", "ward"],
+    "leadershipTitle": "Leadership"
+  }
+}

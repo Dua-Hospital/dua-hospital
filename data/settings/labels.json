@@ -1,0 +1,82 @@
+{
+  "buttons": {
+    "bookOnWhatsApp": "Book on WhatsApp",
+    "call": "Call {phone}",
+    "book": "Book",
+    "bookWith": "Book with {doctor}",
+    "profile": "Profile",
+    "fullProfile": "Full profile",
+    "directions": "Directions",
+    "getDirections": "Get directions",
+    "askOnWhatsApp": "Ask on WhatsApp",
+    "whatsApp": "WhatsApp",
+    "allDepartments": "All departments",
+    "findADoctor": "Find a doctor"
+  },
+  "navigation": {
+    "home": "Home",
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "megaMenuTitle": "Not sure which department you need?",
+    "megaMenuCta": "Ask us on WhatsApp",
+    "mobileEmergency": "Emergencies: call {emergency}. Dua does not run an emergency service."
+  },
+  "footer": {
+    "about": "{tagline}. A family hospital in {area}, {city}.",
+    "follow": "Follow us {handle}",
+    "departments": "Departments",
+    "hospital": "Hospital",
+    "contact": "Contact",
+    "whatsappAndPhone": "WhatsApp and phone",
+    "bottomNote": "Outpatient care and planned deliveries.",
+    "emergency": "For emergencies call {emergency}."
+  },
+  "doctorCard": {
+    "days": "Days",
+    "daysValue": "Mon – Sat",
+    "timings": "Timings",
+    "winterTimings": "Winter timings"
+  },
+  "departmentExplorer": {
+    "filterLabel": "Show departments for",
+    "everyone": "Everyone",
+    "countOne": "{count} department",
+    "countMany": "{count} departments",
+    "services": "{count} services",
+    "view": "View",
+    "noDoctorTitle": "Clinic timings",
+    "noDoctorText": "Ask on WhatsApp",
+    "teamText": "At Dua"
+  },
+  "steps": {
+    "number": "Step {number}"
+  },
+  "conditions": {
+    "filterLabel": "Show conditions by group",
+    "all": "All"
+  },
+  "today": {
+    "title": "Who is in today",
+    "fallback": "Clinic timings, Monday to Saturday",
+    "season": "{day} · {season} timings",
+    "summer": "Summer",
+    "winter": "Winter",
+    "inNow": "In clinic now",
+    "inToday": "In today",
+    "finished": "Finished today",
+    "off": "Off today",
+    "notIn": "Not in today",
+    "staffTitle": "Nursing & delivery team",
+    "staffText": "For admitted patients",
+    "staffTime": "Round the clock",
+    "note": "Clinics run Monday to Saturday. Closed on Sundays and public holidays."
+  },
+  "findUs": {
+    "title": "Find us",
+    "mapTitle": "Map showing {name}, {address}"
+  },
+  "scrollTop": {
+    "label": "Back to top"
+  }
+}

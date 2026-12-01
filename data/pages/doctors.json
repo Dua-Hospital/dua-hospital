@@ -1,0 +1,20 @@
+{
+  "seo": {
+    "title": "Find a Doctor: consultants and timings",
+    "description": "Consultants at Dua Hospital, Multan, with qualifications, departments and clinic timings. Book any doctor on WhatsApp."
+  },
+  "hero": {
+    "label": "Our consultants",
+    "title": "Find a doctor",
+    "lede": "Every consultant at Dua Hospital, with their qualifications, department and clinic timings. Book any doctor directly on WhatsApp."
+  },
+  "today": {
+    "label": "Clinic timings",
+    "title": "Who is in today",
+    "text": "Live from each doctor’s clinic days and hours, in Pakistan time. Clinics are closed on Sundays and public holidays."
+  },
+  "cta": {
+    "title": "Not sure which doctor to see?",
+    "text": "Tell us what’s wrong on WhatsApp and our front desk will point you to the right consultant."
+  }
+}

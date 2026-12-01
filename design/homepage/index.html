@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dua Hospital, Multan · Homepage design sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --b600:#074EA2;--b700:#064188;--b900:#03254F;--b50:#F3F6FA;--b100:#E6EDF6;--b200:#BFD1E7;
+  --g500:#71BF44;--g700:#447C28;--g50:#F1F8EC;
+  --ink:#231F20;--text:#3B3F45;--mut:#5F646B;--line:#DCE4EE;
+  --wrap:1200px;--r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--text);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+h1,h2,h3,h4{color:var(--ink);font-weight:700;letter-spacing:-.025em;line-height:1.08}
+.label{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--b600);letter-spacing:.01em}
+.label span{font-variant-numeric:tabular-nums;color:var(--mut);font-weight:500}
+.label::before{content:"";width:28px;height:1px;background:currentColor}
+.draft{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#8A5A00;background:#FFF4DC;border:1px solid #F2DDA8;border-radius:999px;padding:5px 12px;letter-spacing:.01em;vertical-align:middle}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--g500);color:var(--ink)}
+.btn-wa:hover{background:#63AE38}
+.btn-line{border:1.5px solid var(--b200);color:var(--b600)}
+.btn-line:hover{border-color:var(--b600)}
+.btn-light{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--b600)}
+.link svg{width:18px;height:18px;transition:transform .2s}
+.link:hover svg{transform:translateX(3px)}
+
+/* photo slots: honest placeholders for the shoot */
+.slot{position:relative;background:linear-gradient(160deg,#EAF0F7 0%,#DCE6F2 100%);border-radius:var(--r);overflow:hidden;display:flex;align-items:flex-end}
+.slot .cap{margin:20px;display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.92);border-radius:999px;padding:8px 16px 8px 12px;font-size:13px;font-weight:600;color:var(--b900)}
+.slot .cap svg{width:18px;height:18px;color:var(--b600)}
+.slot .mark{position:absolute;inset:0;margin:auto;width:34%;opacity:.12}
+
+/* top bar + header */
+.util{background:var(--b900);color:#C9D7EA;font-size:14px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;height:42px}
+.util b{color:#fff;font-weight:600}
+.util .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--g500);margin-right:8px;vertical-align:1px}
+header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+header.site .logo{display:flex;align-items:center;gap:12px}header.site .logo img{height:48px;width:auto}header.site .logo b{font-size:22px;font-weight:800;color:var(--b600);letter-spacing:-.02em;line-height:1}header.site .logo small{display:block;font-size:12px;font-weight:600;color:var(--g700);letter-spacing:.04em;margin-top:5px}
+nav.main{display:flex;gap:34px;font-size:16px;font-weight:600;color:var(--ink)}
+nav.main a:hover{color:var(--b600)}
+.head-cta{display:flex;align-items:center;gap:20px}
+.head-cta .tel{font-weight:700;color:var(--b900);font-variant-numeric:tabular-nums}
+.burger{display:none}
+
+/* hero */
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-size:76px;line-height:1.01;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--b600)}
+.hero .lede{font-size:20px;line-height:1.6;margin-top:28px;max-width:540px}
+.hero .ctas{display:flex;gap:12px;margin-top:40px;flex-wrap:wrap}
+.hero .honest{margin-top:28px;font-size:15px;color:var(--mut);display:flex;gap:10px;align-items:flex-start;max-width:520px}
+.hero .honest svg{width:20px;height:20px;flex:none;color:var(--b600);margin-top:2px}
+.hero-media{position:relative}
+.hero-media .slot{aspect-ratio:4/4.6;align-items:flex-start}
+.facts{position:absolute;left:-40px;bottom:40px;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 40px -18px rgba(0,0,0,.22);padding:22px 26px;display:grid;gap:14px;min-width:300px}
+.facts div{display:flex;gap:14px;align-items:center;font-size:15px;color:var(--ink);font-weight:600}
+.facts i{width:36px;height:36px;border-radius:10px;background:var(--b50);display:flex;align-items:center;justify-content:center;flex:none}
+.facts i svg{width:19px;height:19px;color:var(--b600)}
+.facts small{display:block;font-size:13px;font-weight:500;color:var(--mut)}
+
+/* care-for strip */
+.carefor{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.carefor .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.carefor a{padding:30px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.carefor a+a{border-left:1px solid var(--line)}
+.carefor a:hover{background:var(--b50)}
+.carefor b{display:block;font-size:22px;color:var(--ink);letter-spacing:-.01em}
+.carefor span{font-size:15px;color:var(--mut)}
+.carefor svg{width:22px;height:22px;color:var(--b600);flex:none}
+
+/* mission */
+.mission{background:var(--b900);color:#C9D7EA;padding:120px 0}
+.mission .label{color:#8FB4E0}.mission .label span:not(.draft){color:#7E93AE}
+.mission h2{color:#fff;font-size:46px;line-height:1.18;letter-spacing:-.03em;margin-top:28px;max-width:1080px;font-weight:600}
+.mission h2 em{font-style:normal;color:#9BD375}
+.mv{display:grid;grid-template-columns:1fr 2fr;gap:64px;margin-top:72px;padding-top:48px;border-top:1px solid rgba(255,255,255,.14)}
+.mv h3{color:#fff;font-size:15px;font-weight:600;letter-spacing:.02em}
+.mv .vision{font-size:28px;line-height:1.35;color:#fff;font-weight:500;letter-spacing:-.015em;margin-top:14px}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:36px 48px;margin-top:14px}
+.goals li{list-style:none;display:grid;grid-template-columns:44px 1fr;gap:4px 16px}
+.goals .n{grid-row:span 2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:15px}
+.goals b{color:#fff;font-size:19px;font-weight:600}
+.goals p{font-size:16px;line-height:1.55}
+.mission .draft{margin-left:12px}
+
+/* departments */
+.sec{padding:120px 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:56px}
+.sec-head h2{font-size:52px;margin-top:22px}
+.sec-head p{font-size:18px;max-width:500px}
+.filters{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.chip{height:42px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);font:600 15px Figtree,sans-serif;color:var(--ink);background:#fff;cursor:pointer}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.deps{border-top:1px solid var(--ink)}
+.dep{display:grid;grid-template-columns:72px 1.1fr 1.5fr 170px 40px;gap:28px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);transition:background .2s}
+.dep:hover{background:linear-gradient(90deg,var(--b50),#fff)}
+.dep .n{font-size:15px;color:var(--mut);font-variant-numeric:tabular-nums;padding-left:4px}
+.dep h3{font-size:26px;letter-spacing:-.02em}
+.dep .who{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.tag{font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--b50);color:var(--b700)}
+.tag.g{background:var(--g50);color:var(--g700)}
+.dep p{font-size:16px;color:var(--text)}
+.dep .lead{font-size:14px;color:var(--mut);line-height:1.45}
+.dep .lead b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.dep .go{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--b600)}
+.dep:hover .go{background:var(--b600);border-color:var(--b600);color:#fff}
+.dep .go svg{width:18px;height:18px}
+.goodtoknow{margin-top:36px;display:flex;gap:16px;align-items:flex-start;background:var(--b50);border-radius:16px;padding:22px 26px;font-size:16px}
+.goodtoknow svg{width:22px;height:22px;color:var(--b600);flex:none;margin-top:2px}
+.goodtoknow b{color:var(--ink)}
+
+/* featured: birth */
+.feature{padding:0 0 120px}
+.feature .box{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;background:var(--b50)}
+.feature .slot{border-radius:0;min-height:600px}
+.feature .copy{padding:72px 64px;display:flex;flex-direction:column}
+.feature h2{font-size:46px;margin-top:22px}
+.feature .copy>p{font-size:18px;margin-top:20px}
+.flist{margin-top:34px;display:grid;gap:0}
+.flist li{list-style:none;display:grid;grid-template-columns:28px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line);font-size:16px}
+.flist li:last-child{border-bottom:1px solid var(--line)}
+.flist svg{width:22px;height:22px;color:var(--g700);margin-top:1px}
+.flist b{color:var(--ink);font-weight:600}
+.feature .ctas{margin-top:auto;padding-top:36px;display:flex;gap:12px;flex-wrap:wrap}
+
+/* standards */
+.standards{background:#fff;padding:0 0 120px}
+.std{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.std div{padding:40px 36px 40px 0;border-bottom:1px solid var(--line)}
+.std div:not(:nth-child(3n+1)){padding-left:36px;border-left:1px solid var(--line)}
+.std svg{width:30px;height:30px;color:var(--b600)}
+.std h3{font-size:21px;margin-top:22px;letter-spacing:-.015em}
+.std p{font-size:16px;margin-top:10px;color:var(--text)}
+
+/* team */
+.team{background:var(--b50);padding:120px 0}
+.team .slot{aspect-ratio:21/8;background:linear-gradient(160deg,#E0E9F4,#D1DDEC)}
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:0;background:#fff;border-radius:0 0 var(--r) var(--r);border-top:1px solid var(--line)}
+.roles div{padding:26px 28px}
+.roles div+div{border-left:1px solid var(--line)}
+.roles b{display:block;color:var(--ink);font-size:17px}
+.roles span{font-size:14.5px;color:var(--mut)}
+.team .slot{border-radius:var(--r) var(--r) 0 0}
+.docs-head{display:flex;justify-content:space-between;align-items:end;margin:88px 0 28px}
+.docs-head h3{font-size:32px}
+.doclist{display:grid;gap:14px}
+.doc{display:grid;grid-template-columns:96px 1.3fr 1fr 1fr auto;gap:28px;align-items:center;background:#fff;border-radius:18px;padding:16px 24px 16px 16px}
+.doc img{width:96px;height:96px;border-radius:14px;object-fit:cover;object-position:center 20%}
+.doc h4{font-size:21px;letter-spacing:-.015em}
+.doc .sp{font-size:15px;color:var(--b600);font-weight:600;margin-top:2px}
+.doc .q{font-size:14px;color:var(--mut);margin-top:4px}
+.doc .k{font-size:13px;color:var(--mut);font-weight:500}
+.doc .v{font-size:15.5px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.doc .btn{height:46px;font-size:15px;padding:0 20px}
+.doc-more{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border:1.5px dashed var(--b200);border-radius:18px;font-size:15.5px;color:var(--mut)}
+
+/* visit */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+.step{position:relative;padding-top:34px;border-top:2px solid var(--line)}
+.step.first{border-top-color:var(--g500)}
+.step .n{font-size:14px;font-weight:600;color:var(--mut);font-variant-numeric:tabular-nums}
+.step h3{font-size:22px;margin-top:14px;letter-spacing:-.015em}
+.step p{font-size:16px;margin-top:10px}
+.msg{margin-top:56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;border:1px solid var(--line);border-radius:24px;padding:34px 40px}
+.msg .bubble{background:var(--g50);border-radius:4px 18px 18px 18px;padding:16px 20px;font-size:16.5px;color:var(--ink);max-width:560px;margin-top:14px}
+.msg h3{font-size:22px}
+
+/* timings */
+.when{padding:0 0 120px}
+.when .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.today{border:1px solid var(--line);border-radius:24px;padding:40px}
+.today h3{font-size:30px}
+.today .sub{font-size:15px;color:var(--mut);margin-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:26px;font-size:16px}
+td{padding:17px 0;border-top:1px solid var(--line);vertical-align:middle}
+td:first-child b{display:block;color:var(--ink);font-weight:600}
+td:first-child span{font-size:14px;color:var(--mut)}
+td.t{text-align:right;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--g700);background:var(--g50);padding:5px 12px;border-radius:999px;margin-left:10px}
+.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--g500)}
+.where{background:var(--b900);color:#C9D7EA;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.map{height:250px;background:#0A3566;position:relative;overflow:hidden}
+.map svg.roads{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:54%;top:44%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.pin b{background:#fff;color:var(--b900);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.pin i{width:14px;height:14px;border-radius:50%;background:var(--g500);border:3px solid #fff;margin-top:6px}
+.where .in{padding:32px 36px;display:flex;flex-direction:column;gap:18px;flex:1}
+.where h3{color:#fff;font-size:24px}
+.where p{font-size:16px}
+.where .ctas{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}
+
+/* faq */
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.faq h2{font-size:44px;margin-top:22px}
+.qa{border-top:1px solid var(--ink)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:24px 0;font-size:19px;font-weight:600;color:var(--ink)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--b600);flex:none;font-style:normal;font-size:20px;line-height:1}
+.qa details[open] summary i{transform:rotate(45deg)}
+.qa details p{padding:0 60px 24px 0;font-size:16.5px}
+
+/* close + footer */
+.close{padding:0 0 120px}
+.close .box{background:var(--b600);border-radius:32px;padding:88px 80px;display:grid;grid-template-columns:1.3fr auto;gap:48px;align-items:end;color:#DCE7F5}
+.close h2{color:#fff;font-size:56px;line-height:1.04}
+.close p{font-size:18px;margin-top:20px;max-width:560px}
+.close .ctas{display:flex;flex-direction:column;gap:12px}
+footer{background:var(--b900);color:#AFC1D8;padding:80px 0 36px;font-size:15.5px}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px}
+footer img{height:48px;width:auto}
+footer .tag-line{margin-top:20px;max-width:320px}
+footer h4{color:#fff;font-size:15px;font-weight:600;margin-bottom:16px;letter-spacing:.01em}
+footer li{list-style:none;margin-top:10px}
+footer a:hover{color:#fff}
+footer .bottom{display:flex;justify-content:space-between;gap:24px;margin-top:64px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);font-size:14px}
+footer .em{color:#fff;font-weight:600}
+
+/* sample note */
+.note-bar{background:#FFF4DC;color:#6B4700;font-size:13.5px;text-align:center;padding:8px 16px;border-bottom:1px solid #F2DDA8}
+
+/* ---------- mobile ---------- */
+@media (max-width:860px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .util .wrap{height:auto;padding-top:9px;padding-bottom:9px;font-size:13px}
+  .util .hide-m{display:none}
+  header.site .wrap{height:68px}
+  header.site .logo img{height:40px}header.site .logo b{font-size:19px}header.site .logo small{font-size:11px}
+  nav.main,.head-cta .tel,.head-cta .btn{display:none}
+  .burger{display:flex;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);align-items:center;justify-content:center;color:var(--ink)}
+  .burger svg{width:20px;height:20px}
+  .btn{height:48px}
+  .hero{padding:36px 0 56px}
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .hero h1{font-size:46px}
+  .hero .lede{font-size:17.5px;margin-top:18px}
+  .hero .ctas{margin-top:26px}
+  .hero .ctas .btn{flex:1 1 100%}
+  .hero-media .slot{aspect-ratio:4/3.4}
+  .facts{position:static;margin-top:-28px;margin-left:16px;margin-right:16px;min-width:0;position:relative}
+  .carefor .wrap{grid-template-columns:1fr;padding:0}
+  .carefor a{padding:20px}
+  .carefor a+a{border-left:0;border-top:1px solid var(--line)}
+  .carefor b{font-size:19px}
+  .mission,.sec,.team{padding:72px 0}
+  .mission h2{font-size:31px;line-height:1.22}
+  .mv{grid-template-columns:1fr;gap:28px;margin-top:44px;padding-top:32px}
+  .mv .vision{font-size:22px}
+  .goals{grid-template-columns:1fr;gap:24px}
+  .sec-head{grid-template-columns:1fr;gap:16px;margin-bottom:32px}
+  .sec-head h2,.faq h2{font-size:34px}
+  .dep{grid-template-columns:1fr 40px;gap:10px 16px;padding:22px 0}
+  .dep .n{display:none}
+  .dep>div:first-of-type{grid-column:1}
+  .dep>p,.dep .lead{grid-column:1}
+  .dep .go{grid-row:1;grid-column:2}
+  .dep h3{font-size:21px}
+  .feature{padding-bottom:72px}
+  .feature .box{grid-template-columns:1fr}
+  .feature .slot{min-height:260px}
+  .feature .copy{padding:36px 24px}
+  .feature h2{font-size:32px}
+  .standards{padding-bottom:72px}
+  .std{grid-template-columns:1fr}
+  .std div,.std div:not(:nth-child(3n+1)){padding:26px 0;border-left:0}
+  .team .slot{aspect-ratio:4/3}
+  .roles{grid-template-columns:1fr 1fr}
+  .roles div{padding:18px 18px}
+  .roles div:nth-child(3){border-left:0}
+  .roles div:nth-child(n+3){border-top:1px solid var(--line)}
+  .docs-head{margin:56px 0 20px;flex-direction:column;align-items:flex-start;gap:10px}
+  .docs-head h3{font-size:26px}
+  .doc{grid-template-columns:72px 1fr;gap:6px 16px;padding:14px}
+  .doc img{width:72px;height:72px;grid-row:span 1}
+  .doc>div:nth-child(3),.doc>div:nth-child(4){grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+  .doc .btn{grid-column:1/-1;width:100%}
+  .doc-more{flex-direction:column;align-items:flex-start;gap:8px}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .msg{grid-template-columns:1fr;gap:20px;padding:24px}
+  .when{padding-bottom:72px}
+  .when .grid{grid-template-columns:1fr}
+  .today{padding:26px 22px}
+  td:first-child{padding-right:12px}
+  .live{display:table;margin:6px 0 0 auto}
+  .faq .grid{grid-template-columns:1fr;gap:24px}
+  .qa summary{font-size:17px}
+  .close{padding-bottom:72px}
+  .close .box{grid-template-columns:1fr;padding:48px 26px;border-radius:24px}
+  .close h2{font-size:36px}
+  footer .top{grid-template-columns:1fr 1fr;gap:36px}
+  footer .top>div:first-child{grid-column:1/-1}
+  footer .bottom{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<div class="note-bar">Design sample. Grey photo frames mark the shots for Dua's photo shoot. Items marked “Draft” wait for leadership approval.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.36A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.08.8.82-3-.2-.31a8.2 8.2 0 1 1 6.96 3.84Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.75 2.75 0 0 0-.86 2.04c0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.2 3.7 1.56.68 2.17.73 2.95.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M14.5 4h-5L7.5 6.5H4a2 2 0 0 0-2 2V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8.5a2 2 0 0 0-2-2h-3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v6M12 7.5v.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8 12.3 2.6 2.6L16 9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="people" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-6A8 8 0 1 1 21 12Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 11h7M8.5 14h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 2v6h6M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="stetho" viewBox="0 0 24 24"><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1M8 15a6 6 0 0 0 12 0v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<div class="util">
+  <div class="wrap">
+    <span><span class="dot"></span>Outpatient services · <b>For emergencies call 1122</b></span>
+    <span class="hide-m">Garden Town, Multan · WhatsApp <b>+92 335 8028888</b></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Dua Hospital, home"><img src="assets/icon-blue.svg" alt=""><span><b>Dua Hospital</b><small>Caring hands for every stage</small></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#about">About Dua</a>
+      <a href="#departments">Departments</a>
+      <a href="#team">Doctors</a>
+      <a href="#visit">Your visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Book on WhatsApp</a>
+      <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- 1. THE PROMISE -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Caring hands for <em>every stage.</em></h1>
+      <p class="lede">Dua Hospital is a family hospital in Garden Town, Multan. Women’s health and pregnancy, safe deliveries, care for newborns and children, and medicine for adults, all under one roof.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Book on WhatsApp</a>
+        <a class="btn btn-line" href="#departments">Explore our care<svg><use href="#arrow"/></svg></a>
+      </div>
+      <p class="honest"><svg><use href="#info"/></svg>We provide outpatient care and planned deliveries. We do not run an emergency service. In an emergency, call 1122.</p>
+    </div>
+    <div class="hero-media">
+      <div class="slot">
+        <img class="mark" src="assets/icon-blue.svg" alt="">
+        <span class="cap"><svg><use href="#cam"/></svg>Photo shoot: the Dua team together at reception</span>
+      </div>
+      <div class="facts">
+        <div><i><svg><use href="#clock"/></svg></i><span>Clinics Monday to Saturday<small>Evenings, from 5:00 PM</small></span></div>
+        <div><i><svg><use href="#people"/></svg></i><span>Staff with admitted patients<small>Round the clock</small></span></div>
+        <div><i><svg><use href="#pin"/></svg></i><span>Bank Plaza, Sher Shah Road<small>Near Shell petrol pump</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="carefor" aria-label="Find care for">
+  <div class="wrap">
+    <a href="#departments"><span><b>Care for women</b><span>Pregnancy, birth and women’s health</span></span><svg><use href="#arrow"/></svg></a>
+    <a href="#departments"><span><b>Care for children</b><span>Newborns, babies and growing children</span></span><svg><use href="#arrow"/></svg></a>
+    <a href="#departments"><span><b>Care for adults</b><span>Everyday illness and long-term conditions</span></span><svg><use href="#arrow"/></svg></a>
+  </div>
+</div>
+
+<!-- 2. WHY WE EXIST -->
+<section class="mission" id="about">
+  <div class="wrap">
+    <p class="label">Why we exist <span class="draft" style="margin-left:6px">Draft</span></p>
+    <h2>Our mission is to give every family in Multan <em>expert, respectful care at every stage of life</em>, from pregnancy and birth to childhood and adult health, close to home and easy to reach.</h2>
+    <div class="mv">
+      <div>
+        <h3>Our vision</h3>
+        <p class="vision">To be the hospital Multan families trust first, for every stage of life.</p>
+      </div>
+      <div>
+        <h3>What we work towards</h3>
+        <ul class="goals">
+          <li><span class="n">1</span><b>Care under one roof</b><p>The specialists a family needs, in one place, growing as your needs grow.</p></li>
+          <li><span class="n">2</span><b>Easy to reach</b><p>Clear timings, one number, and a direct reply on WhatsApp.</p></li>
+          <li><span class="n">3</span><b>Clear at every step</b><p>You leave knowing what was found and what happens next.</p></li>
+          <li><span class="n">4</span><b>Respect and privacy</b><p>Women’s care led by women, and privacy in every consultation.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. WHAT WE SERVE -->
+<section class="sec" id="departments">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label">What we serve</p>
+        <h2>Our departments</h2>
+      </div>
+      <p>Every department at Dua, and what each one treats. Choose who the care is for, or open a department to see its doctors and timings.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Show care for">
+      <button class="chip on">Everyone</button>
+      <button class="chip">Women</button>
+      <button class="chip">Children</button>
+      <button class="chip">Adults</button>
+    </div>
+    <div class="deps">
+      <a class="dep" href="#">
+        <span class="n">01</span>
+        <div><h3>Gynaecology &amp; Obstetrics</h3><div class="who"><span class="tag">Women</span></div></div>
+        <p>Pregnancy check-ups and complications, periods, prolapse, infections, and fertility guidance including IUI and IVF advice.</p>
+        <span class="lead"><b>Dr. Zeb Riaz</b>MRCOG (UK)</span>
+        <span class="go"><svg><use href="#arrow"/></svg></span>
+      </a>
+      <a class="dep" href="#">
+        <span class="n">02</span>
+        <div><h3>Deliveries</h3><div class="who"><span class="tag">Women</span><span class="tag g">Newborns</span></div></div>
+        <p>Normal deliveries and C-sections, planned by appointment, with staff on duty for admitted mothers round the clock.</p>
+        <span class="lead"><b>Delivery team</b>Led by Dr. Zeb Riaz</span>
+        <span class="go"><svg><use href="#arrow"/></svg></span>
+      </a>
+      <a class="dep" href="#">
+        <span class="n">03</span>
+        <div><h3>Well Baby Nursery</h3><div class="who"><span class="tag g">Newborns</span></div></div>
+        <p>Care for healthy newborns in their first days, close to their mothers.</p>
+        <span class="lead"><b>Nursery team</b>With every delivery</span>
+        <span class="go"><svg><use href="#arrow"/></svg></span>
+      </a>
+      <a class="dep" href="#">
+        <span class="n">04</span>
+        <div><h3>Children’s Health</h3><div class="who"><span class="tag g">Children</span></div></div>
+        <p>Everyday illnesses in babies and children: fever, coughs, stomach upsets and more.</p>
+        <span class="lead"><b>Paediatric care</b>Doctor details to come</span>
+        <span class="go"><svg><use href="#arrow"/></svg></span>
+      </a>
+      <a class="dep" href="#">
+        <span class="n">05</span>
+        <div><h3>General Medicine</h3><div class="who"><span class="tag">Adults</span></div></div>
+        <p>Fever, diabetes, blood pressure, heart, kidney, chest and stomach problems, and long-term conditions.</p>
+        <span class="lead"><b>Dr. Hasan Aziz</b>FCPS (Medicine)</span>
+        <span class="go"><svg><use href="#arrow"/></svg></span>
+      </a>
+    </div>
+    <div class="goodtoknow"><svg><use href="#info"/></svg><p><b>Good to know.</b> Dua provides outpatient care and planned deliveries. We do not have an emergency department or a NICU. For fertility treatment such as IUI and IVF, we give guidance and refer you onward.</p></div>
+  </div>
+</section>
+
+<!-- FEATURED SERVICE -->
+<section class="feature">
+  <div class="wrap">
+    <div class="box">
+      <div class="slot"><img class="mark" src="assets/icon-blue.svg" alt=""><span class="cap"><svg><use href="#cam"/></svg>Photo shoot: a mother and newborn in the nursery (with consent)</span></div>
+      <div class="copy">
+        <p class="label">Featured · Birth at Dua</p>
+        <h2>From your first check-up to your baby’s first days.</h2>
+        <p>One team cares for you through pregnancy, delivery and the days after, so you always know who is looking after you and your baby.</p>
+        <ul class="flist">
+          <li><svg><use href="#check"/></svg><span><b>Pregnancy care</b> with a female, UK-qualified consultant</span></li>
+          <li><svg><use href="#check"/></svg><span><b>Normal delivery or C-section,</b> planned with you in advance</span></li>
+          <li><svg><use href="#check"/></svg><span><b>Staff with you round the clock</b> while you are admitted</span></li>
+          <li><svg><use href="#check"/></svg><span><b>A well baby nursery</b> for your newborn’s first days</span></li>
+        </ul>
+        <div class="ctas">
+          <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Plan your delivery</a>
+          <a class="btn btn-line" href="#">About deliveries<svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW WE SERVE -->
+<section class="standards">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label">How we serve <span class="draft" style="margin-left:6px">Draft</span></p>
+        <h2>What you can expect, every visit</h2>
+      </div>
+      <p>Our values, written as promises you can hold us to.</p>
+    </div>
+    <div class="std">
+      <div><svg><use href="#heart"/></svg><h3>Treated like family</h3><p>Time to listen, and care that is warm as well as expert.</p></div>
+      <div><svg><use href="#shield"/></svg><h3>Privacy and dignity</h3><p>Private consultations, and a female doctor for women’s care.</p></div>
+      <div><svg><use href="#doc"/></svg><h3>Honest, plain answers</h3><p>What we found, what it means and what happens next. No false promises.</p></div>
+      <div><svg><use href="#chat"/></svg><h3>A real reply</h3><p>Message us on WhatsApp and our front desk replies with a time.</p></div>
+      <div><svg><use href="#clock"/></svg><h3>Timings you can trust</h3><p>Every doctor’s timings are kept up to date on this site.</p></div>
+      <div><svg><use href="#stetho"/></svg><h3>Specialist expertise</h3><p>Consultants trained in Pakistan and the UK, with their qualifications shown.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. WHO SERVES YOU -->
+<section class="team" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label">Who serves you</p>
+        <h2>One team, around your family</h2>
+      </div>
+      <p>Consultants, nurses, the delivery and nursery teams, and the front desk who answer your messages. Every person here is part of your care.</p>
+    </div>
+    <div class="slot"><img class="mark" src="assets/icon-blue.svg" alt="" style="width:16%"><span class="cap"><svg><use href="#cam"/></svg>Photo shoot: the whole Dua team, group portrait</span></div>
+    <div class="roles">
+      <div><b>Consultants</b><span>Specialist doctors by department</span></div>
+      <div><b>Nursing &amp; delivery</b><span>With admitted mothers, day and night</span></div>
+      <div><b>Nursery team</b><span>Newborn care after delivery</span></div>
+      <div><b>Front desk</b><span>Answers your WhatsApp and calls</span></div>
+    </div>
+
+    <div class="docs-head">
+      <h3>Our consultants</h3>
+      <a class="link" href="#">Find a doctor<svg><use href="#arrow"/></svg></a>
+    </div>
+    <div class="doclist">
+      <div class="doc">
+        <img src="assets/zeb2.jpg" alt="Dr. Zeb Riaz">
+        <div><h4>Dr. Zeb Riaz</h4><p class="sp">Gynaecology &amp; Obstetrics</p><p class="q">MBBS · FCPS · MRCOG (UK) · Owner &amp; CEO</p></div>
+        <div><p class="k">Days</p><p class="v">Mon – Sat</p></div>
+        <div><p class="k">Timings</p><p class="v">5:00 – 9:00 PM</p></div>
+        <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Book</a>
+      </div>
+      <div class="doc">
+        <img src="assets/hasan.jpg" alt="Dr. Hasan Aziz">
+        <div><h4>Dr. Hasan Aziz</h4><p class="sp">General Medicine</p><p class="q">MBBS · FCPS (Medicine) · Medical Director</p></div>
+        <div><p class="k">Days</p><p class="v">Mon – Sat</p></div>
+        <div><p class="k">Timings</p><p class="v">8:00 – 9:30 PM</p></div>
+        <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Book</a>
+      </div>
+      <div class="doc-more"><span>New consultants appear here as they join Dua, each with their own page and timings.</span><a class="link" href="#">See all doctors<svg><use href="#arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PATH -->
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label">Your visit</p>
+        <h2>Four simple steps</h2>
+      </div>
+      <p>No forms and no waiting on hold. Most families book in one message.</p>
+    </div>
+    <div class="steps">
+      <div class="step first"><span class="n">Step 1</span><h3>Message us</h3><p>Send a WhatsApp message saying which doctor or department you need.</p></div>
+      <div class="step"><span class="n">Step 2</span><h3>Get a time</h3><p>Our front desk replies with an appointment time that suits you.</p></div>
+      <div class="step"><span class="n">Step 3</span><h3>Visit Dua</h3><p>First floor, Bank Plaza. Bring any previous reports and your medicines.</p></div>
+      <div class="step"><span class="n">Step 4</span><h3>Leave with a plan</h3><p>Your doctor explains what was found and what happens next.</p></div>
+    </div>
+    <div class="msg">
+      <div>
+        <h3>We’ve written the first message for you</h3>
+        <p class="bubble">Assalam o Alaikum. I’d like to book an appointment at Dua Hospital.</p>
+      </div>
+      <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Send on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- TIMINGS & LOCATION -->
+<section class="when" id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="today">
+        <h3>Who is in today</h3>
+        <p class="sub">Friday · Winter timings</p>
+        <table>
+          <tr><td><b>Dr. Zeb Riaz</b><span>Gynaecology &amp; Obstetrics</span></td><td class="t">5:00 – 9:00 PM<span class="live">In today</span></td></tr>
+          <tr><td><b>Dr. Hasan Aziz</b><span>General Medicine</span></td><td class="t">8:00 – 9:30 PM<span class="live">In today</span></td></tr>
+          <tr><td><b>Nursing &amp; delivery team</b><span>For admitted patients</span></td><td class="t">Round the clock</td></tr>
+        </table>
+        <p class="sub" style="margin-top:20px">Clinics run Monday to Saturday. Closed on Sundays and public holidays.</p>
+      </div>
+      <div class="where">
+        <div class="map" aria-label="Map">
+          <svg class="roads" viewBox="0 0 500 250" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#1A4C85" stroke-width="10" stroke-linecap="round"><path d="M-10 160 L520 120"/><path d="M270 -10 L250 260"/><path d="M60 -10 L120 260"/><path d="M380 -10 L430 260"/></g><g fill="none" stroke="#123F72" stroke-width="5"><path d="M-10 60 L520 40"/><path d="M-10 225 L520 210"/><path d="M180 -10 L170 260"/></g></svg>
+          <div class="pin"><b>Dua Hospital</b><i></i></div>
+        </div>
+        <div class="in">
+          <h3>Find us</h3>
+          <p>First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan. Near the Shell petrol pump, opposite Taunsa Street.</p>
+          <div class="ctas">
+            <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>WhatsApp</a>
+            <a class="btn btn-light" href="#"><svg><use href="#pin"/></svg>Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="label">Questions families ask</p>
+        <h2>Before you visit</h2>
+      </div>
+      <div class="qa">
+        <details open><summary>What are the consultation fees?<i>+</i></summary><p>Send us a message on WhatsApp and our front desk will tell you the fee for the doctor you want to see.</p></details>
+        <details><summary>What should I do in an emergency?<i>+</i></summary><p></p></details>
+        <details><summary>Will a female doctor see me?<i>+</i></summary><p></p></details>
+        <details><summary>Can a family member come with me?<i>+</i></summary><p></p></details>
+        <details><summary>What should I bring to my appointment?<i>+</i></summary><p></p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>Care for your whole family, in one place.</h2>
+        <p>Tell us who needs care and we’ll find the right doctor and a time that suits you.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-wa" href="#"><svg><use href="#wa"/></svg>Book on WhatsApp</a>
+        <a class="btn btn-light" href="#"><svg><use href="#phone"/></svg>Call +92 335 8028888</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div><img src="assets/logo-white.svg" alt="Dua Hospital"><p class="tag-line">Caring hands for every stage. A family hospital in Garden Town, Multan.</p></div>
+      <div><h4>Departments</h4><ul><li><a href="#">Gynaecology &amp; Obstetrics</a></li><li><a href="#">Deliveries</a></li><li><a href="#">Well Baby Nursery</a></li><li><a href="#">Children’s Health</a></li><li><a href="#">General Medicine</a></li></ul></div>
+      <div><h4>Hospital</h4><ul><li><a href="#">About Dua</a></li><li><a href="#">Our doctors</a></li><li><a href="#">Your visit</a></li><li><a href="#">Privacy &amp; terms</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>WhatsApp and phone<br><a class="em" href="#">+92 335 8028888</a></li><li>First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan</li><li><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a> · <a href="#">TikTok</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2026 Dua Hospital, Multan</span><span>Outpatient services only. <span class="em">For emergencies call 1122.</span></span></div>
+  </div>
+</footer>
+</body>
+</html>
