@@ -16,9 +16,8 @@
     "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan"
   },
   "contact": {
-    "phoneDisplay": "+92 335 8028888",
-    "phoneTel": "+923358028888",
-    "whatsapp": "923358028888",
+    "whatsapp": "923147122944",
+    "whatsappDisplay": "0314 7122944",
     "emergencyNumber": "1122"
   },
   "hours": {
@@ -26,7 +25,14 @@
     "clinicDays": "Monday to Saturday",
     "operations": "Outpatient (OPD) services and planned deliveries. No emergency service.",
     "holidayNote": "On public holidays timings can change. Send a message before you come.",
-    "summerMonths": [4, 5, 6, 7, 8, 9]
+    "summerMonths": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
   },
   "announcement": {
     "enabled": true,
@@ -36,27 +42,122 @@
   "social": {
     "handle": "@duahospitalmultan",
     "links": [
-      { "id": "facebook", "enabled": true, "order": 1, "platform": "facebook", "label": "Facebook", "url": "https://www.facebook.com/duahospitalmultan" },
-      { "id": "instagram", "enabled": true, "order": 2, "platform": "instagram", "label": "Instagram", "url": "https://www.instagram.com/duahospitalmultan/" },
-      { "id": "youtube", "enabled": true, "order": 3, "platform": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@duahospitalmultan" },
-      { "id": "tiktok", "enabled": true, "order": 4, "platform": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@duahospitalmultan" }
+      {
+        "id": "facebook",
+        "enabled": true,
+        "order": 1,
+        "platform": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/duahospitalmultan"
+      },
+      {
+        "id": "instagram",
+        "enabled": true,
+        "order": 2,
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/duahospitalmultan/"
+      },
+      {
+        "id": "youtube",
+        "enabled": true,
+        "order": 3,
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@duahospitalmultan"
+      },
+      {
+        "id": "tiktok",
+        "enabled": true,
+        "order": 4,
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@duahospitalmultan"
+      }
     ]
   },
   "navigation": {
     "main": [
-      { "id": "about", "enabled": true, "order": 1, "label": "About Us", "href": "/about-us/" },
-      { "id": "departments", "enabled": true, "order": 2, "label": "Departments", "href": "/departments/", "megaMenu": true },
-      { "id": "doctors", "enabled": true, "order": 3, "label": "Find a Doctor", "href": "/doctors/" },
-      { "id": "patient-guide", "enabled": true, "order": 4, "label": "Patient Guide", "href": "/patient-guide/" },
-      { "id": "contact", "enabled": true, "order": 5, "label": "Contact Us", "href": "/contact-us/" }
+      {
+        "id": "about",
+        "enabled": true,
+        "order": 1,
+        "label": "About Us",
+        "href": "/about-us/"
+      },
+      {
+        "id": "departments",
+        "enabled": true,
+        "order": 2,
+        "label": "Departments",
+        "href": "/departments/",
+        "megaMenu": true
+      },
+      {
+        "id": "doctors",
+        "enabled": true,
+        "order": 3,
+        "label": "Find a Doctor",
+        "href": "/doctors/"
+      },
+      {
+        "id": "patient-guide",
+        "enabled": true,
+        "order": 4,
+        "label": "Patient Guide",
+        "href": "/patient-guide/"
+      },
+      {
+        "id": "contact",
+        "enabled": true,
+        "order": 5,
+        "label": "Contact Us",
+        "href": "/contact-us/"
+      }
     ],
     "footer": [
-      { "id": "home", "enabled": true, "order": 1, "label": "Home", "href": "/" },
-      { "id": "about", "enabled": true, "order": 2, "label": "About Us", "href": "/about-us/" },
-      { "id": "doctors", "enabled": true, "order": 3, "label": "Find a Doctor", "href": "/doctors/" },
-      { "id": "patient-guide", "enabled": true, "order": 4, "label": "Patient Guide", "href": "/patient-guide/" },
-      { "id": "contact", "enabled": true, "order": 5, "label": "Contact Us", "href": "/contact-us/" },
-      { "id": "privacy", "enabled": true, "order": 6, "label": "Privacy & Terms", "href": "/privacy-and-terms/" }
+      {
+        "id": "home",
+        "enabled": true,
+        "order": 1,
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "id": "about",
+        "enabled": true,
+        "order": 2,
+        "label": "About Us",
+        "href": "/about-us/"
+      },
+      {
+        "id": "doctors",
+        "enabled": true,
+        "order": 3,
+        "label": "Find a Doctor",
+        "href": "/doctors/"
+      },
+      {
+        "id": "patient-guide",
+        "enabled": true,
+        "order": 4,
+        "label": "Patient Guide",
+        "href": "/patient-guide/"
+      },
+      {
+        "id": "contact",
+        "enabled": true,
+        "order": 5,
+        "label": "Contact Us",
+        "href": "/contact-us/"
+      },
+      {
+        "id": "privacy",
+        "enabled": true,
+        "order": 6,
+        "label": "Privacy & Terms",
+        "href": "/privacy-and-terms/"
+      }
     ]
   },
   "whatsappMessages": {
@@ -74,7 +175,12 @@
   "seo": {
     "titleTemplate": "%s | Dua Hospital, Multan",
     "defaultTitle": "Dua Hospital, Multan · Caring hands for every stage",
-    "medicalSpecialties": ["Obstetric", "Gynecologic", "Pediatric", "InternalMedicine"],
+    "medicalSpecialties": [
+      "Obstetric",
+      "Gynecologic",
+      "Pediatric",
+      "InternalMedicine"
+    ],
     "themeColor": "#074EA2"
   },
   "legal": {

@@ -1,7 +1,6 @@
 {
   "buttons": {
     "bookOnWhatsApp": "Book on WhatsApp",
-    "call": "Call {phone}",
     "book": "Book",
     "bookWith": "Book with {doctor}",
     "profile": "Profile",
@@ -11,7 +10,8 @@
     "askOnWhatsApp": "Ask on WhatsApp",
     "whatsApp": "WhatsApp",
     "allDepartments": "All departments",
-    "findADoctor": "Find a doctor"
+    "findADoctor": "Find a doctor",
+    "whatsappNumber": "WhatsApp {phone}"
   },
   "navigation": {
     "home": "Home",
@@ -28,9 +28,9 @@
     "departments": "Departments",
     "hospital": "Hospital",
     "contact": "Contact",
-    "whatsappAndPhone": "WhatsApp and phone",
     "bottomNote": "Outpatient care and planned deliveries.",
-    "emergency": "For emergencies call {emergency}."
+    "emergency": "For emergencies call {emergency}.",
+    "bookings": "Bookings on WhatsApp only"
   },
   "doctorCard": {
     "days": "Days",

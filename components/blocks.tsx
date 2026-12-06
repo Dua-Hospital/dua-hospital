@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import Icon from './Icon';
-import { ArrowLink, CallButton, JsonLd, Label, Photo, WaButton } from './ui';
+import { ArrowLink, NumberButton, JsonLd, Label, Photo, WaButton } from './ui';
 import TodayPanel from './TodayPanel';
 import { getDoctors } from '@/lib/api';
 import type { Doctor, Faq, Photo as PhotoData } from '@/lib/api/types';
@@ -176,7 +176,7 @@ export function CtaBand({ title = SITE.cta.title, text = SITE.cta.text }: { titl
           </div>
           <div className="cta-actions">
             <WaButton />
-            <CallButton className="btn-light" />
+            <NumberButton className="btn-light" />
           </div>
           <span className="cta-orb" aria-hidden="true" />
         </div>

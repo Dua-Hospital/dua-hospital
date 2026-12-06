@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Icon from '@/components/Icon';
 import SocialLinks from '@/components/SocialLinks';
-import { CallButton, WaButton } from '@/components/ui';
+import { NumberButton, WaButton } from '@/components/ui';
 import { CtaBand, FindUs, PageHero } from '@/components/blocks';
 import { getPage, getPhoto } from '@/lib/api';
 import { SITE, navLabel, siteText } from '@/lib/settings';
@@ -23,19 +23,19 @@ export default async function ContactPage() {
     <>
       <PageHero crumbs={[{ name: navLabel(PATH, 'Contact Us'), path: PATH }]} label={page.hero.label} title={page.hero.title} lede={page.hero.lede} photo={heroPhoto}>
         <WaButton />
-        <CallButton />
+        <NumberButton />
       </PageHero>
 
       {page.ways.length ? (
         <section className="sec sec-tight">
           <div className="wrap">
-            <div className="std std-4" data-stagger>
+            <div className="std" data-stagger>
               {page.ways.map((w) => (
                 <div className="std-item" key={w.id} data-reveal>
                   <span className="std-ico">
                     <Icon name={w.icon} size={26} />
                   </span>
-                  <h3>{w.title}</h3>
+                  <h3>{siteText(w.title)}</h3>
                   <p>{siteText(w.text)}</p>
                 </div>
               ))}

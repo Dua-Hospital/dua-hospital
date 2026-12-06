@@ -2,7 +2,7 @@
 
 import type { Metadata } from 'next';
 import type { Department, Doctor, Faq, Seo } from './api/types';
-import { SITE } from './settings';
+import { SITE, siteText } from './settings';
 
 const SITE_URL = SITE.url;
 const HOSPITAL_ID = `${SITE_URL}/#hospital`;
@@ -37,7 +37,7 @@ export function hospitalJsonLd(departments: Pick<Department, 'slug' | 'name'>[])
     description: SITE.description,
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/brand/icon-blue.svg`,
-    telephone: SITE.contact.phoneTel,
+    telephone: `+${SITE.contact.whatsapp}`,
     address: {
       '@type': 'PostalAddress',
       streetAddress: SITE.address.street,
@@ -66,7 +66,7 @@ export function physicianJsonLd(d: Doctor) {
     description: d.bio,
     jobTitle: d.specialty,
     hospitalAffiliation: { '@id': HOSPITAL_ID },
-    telephone: `+${d.contact.whatsapp}`,
+    telephone: `+${SITE.contact.whatsapp}`,
     address: {
       '@type': 'PostalAddress',
       streetAddress: SITE.address.street,
@@ -106,6 +106,6 @@ export function faqJsonLd(faqs: Faq[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: siteText(f.answer) } })),
   };
 }

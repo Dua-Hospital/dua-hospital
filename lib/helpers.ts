@@ -4,10 +4,10 @@ import type { Department, Doctor, Photo } from './api/types';
 import { SITE } from './settings';
 import { fill } from './text';
 
-/** WhatsApp link to the doctor, with the "doctor" message from settings pre-filled. */
-export function bookingLink(doctor: Pick<Doctor, 'name' | 'contact'>): string {
+/** Booking link for a doctor: the hospital WhatsApp, with the "doctor" message pre-filled so the front desk knows who it is for. */
+export function bookingLink(doctor: Pick<Doctor, 'name'>): string {
   const text = fill(SITE.whatsappMessages.doctor, { doctor: doctor.name });
-  return `https://wa.me/${doctor.contact.whatsapp}?text=${encodeURIComponent(text)}`;
+  return `https://wa.me/${SITE.contact.whatsapp}?text=${encodeURIComponent(text)}`;
 }
 
 /** Timings at the doctor's first clinic, e.g. "5:00 PM – 9:00 PM". Seasonal clinics return winter hours. */

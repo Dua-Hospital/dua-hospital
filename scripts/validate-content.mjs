@@ -110,7 +110,6 @@ for (const d of col.doctors) {
   if (!DEPARTMENTS.has(d.department)) err(at, `department "${d.department}" does not exist in collections/departments.json`);
   else if (!col.departments.find((x) => x.id === d.department)?.doctors?.includes(d.id))
     warn(at, `is not listed in the "doctors" of department "${d.department}", so it won't show on that department page`);
-  if (!/^\d{10,15}$/.test(d.contact?.whatsapp ?? '')) err(at, 'contact.whatsapp must be digits only, with country code (e.g. 923001234567)');
   const s = d.schedule ?? {};
   if (!Array.isArray(s.weekdays) || s.weekdays.some((n) => !Number.isInteger(n) || n < 0 || n > 6)) err(at, 'schedule.weekdays must be numbers 0 (Sunday) to 6 (Saturday)');
   for (const season of ['winter', 'summer']) {
@@ -123,6 +122,7 @@ for (const d of col.doctors) {
 
 /* ---------- pages ---------- */
 
+if (!/^\d{10,15}$/.test(site?.contact?.whatsapp ?? '')) err('settings/site contact.whatsapp', 'must be digits only, with country code (e.g. 923001234567)');
 const MESSAGES = new Set(Object.keys(site?.whatsappMessages ?? {}));
 const msgRef = (where, key) => key && !MESSAGES.has(key) && err(where, `WhatsApp message "${key}" does not exist in settings/site.json whatsappMessages`);
 

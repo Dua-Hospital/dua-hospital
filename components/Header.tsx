@@ -11,7 +11,7 @@ import SocialLinks from './SocialLinks';
 import type { Photo } from '@/lib/api/types';
 import { focusStyle, sized } from '@/lib/helpers';
 import { LABELS, SITE, siteText } from '@/lib/settings';
-import { HOSPITAL_PHONE_DISPLAY, HOSPITAL_PHONE_TEL, hospitalWhatsApp } from '@/lib/site';
+import { HOSPITAL_WHATSAPP_DISPLAY, hospitalWhatsApp } from '@/lib/site';
 
 export interface HeaderProps {
   departments: { slug: string; name: string; summary: string }[];
@@ -83,7 +83,7 @@ export default function Header({ departments, megaPhoto }: HeaderProps) {
               {siteText(SITE.announcement.text)} · <b>{siteText(SITE.announcement.highlight)}</b>
             </span>
             <span className="hide-m">
-              {SITE.address.area}, {SITE.address.city} · <a href={`tel:${HOSPITAL_PHONE_TEL}`}>{HOSPITAL_PHONE_DISPLAY}</a>
+              {SITE.address.area}, {SITE.address.city} · <a href={hospitalWhatsApp()} target="_blank" rel="noopener" data-track="whatsapp">WhatsApp {HOSPITAL_WHATSAPP_DISPLAY}</a>
             </span>
           </div>
         </div>
@@ -182,11 +182,7 @@ export default function Header({ departments, megaPhoto }: HeaderProps) {
         <div className="mm-foot">
           <a className="btn btn-wa" href={hospitalWhatsApp()} target="_blank" rel="noopener" data-track="whatsapp">
             <WhatsAppIcon />
-            <span>{LABELS.buttons.bookOnWhatsApp}</span>
-          </a>
-          <a className="btn btn-line" href={`tel:${HOSPITAL_PHONE_TEL}`} data-track="call">
-            <Icon name="phone" />
-            <span>{siteText(LABELS.buttons.call)}</span>
+            <span>{siteText(LABELS.buttons.whatsappNumber)}</span>
           </a>
           <SocialLinks links={social} />
           <p>{siteText(L.mobileEmergency)}</p>

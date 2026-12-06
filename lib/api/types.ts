@@ -69,7 +69,8 @@ export interface SiteSettings {
     landmark: string;
     mapsQuery: string;
   };
-  contact: { phoneDisplay: string; phoneTel: string; whatsapp: string; emergencyNumber: string };
+  /** Bookings are on WhatsApp only. `whatsapp` is digits with country code; `whatsappDisplay` is how the number is shown. */
+  contact: { whatsapp: string; whatsappDisplay: string; emergencyNumber: string };
   hours: { building: string; clinicDays: string; operations: string; holidayNote: string; summerMonths: number[] };
   announcement: { enabled: boolean; text: string; highlight: string };
   social: { handle: string; links: SocialLink[] };
@@ -211,7 +212,8 @@ export interface DoctorRecord extends Entry {
   department: string;
   /** Photo id. */
   photo: string;
-  contact: { whatsapp: string; website: string };
+  /** Bookings for every doctor go through the hospital WhatsApp (settings/site.json contact). */
+  contact: { website: string };
   social: { id: string; order: number; platform: string; label: string; url: string }[];
   conditionGroups: ConditionGroup[];
   clinics: Clinic[];

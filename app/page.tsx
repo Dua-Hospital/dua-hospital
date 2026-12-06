@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import Icon from '@/components/Icon';
 import ScrubText from '@/components/ScrubText';
 import DepartmentExplorer from '@/components/DepartmentExplorer';
-import { ArrowLink, CallButton, JsonLd, Label, Photo, WaButton } from '@/components/ui';
+import { ArrowLink, NumberButton, JsonLd, Label, Photo, WaButton } from '@/components/ui';
 import { CtaBand, DoctorGrid, FaqList, FindUs, SectionHead } from '@/components/blocks';
 import {
   getAudiences,
@@ -274,7 +274,7 @@ export default async function HomePage() {
             </div>
             <div className="msg-actions">
               <WaButton />
-              <CallButton />
+              <NumberButton />
             </div>
           </div>
         </div>

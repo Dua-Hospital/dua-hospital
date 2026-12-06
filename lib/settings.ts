@@ -31,7 +31,7 @@ export const SITE_VARS = {
   address: SITE.address.full,
   addressShort: SITE.address.short,
   landmark: SITE.address.landmark,
-  phone: SITE.contact.phoneDisplay,
+  phone: SITE.contact.whatsappDisplay,
   emergency: SITE.contact.emergencyNumber,
   clinicDays: SITE.hours.clinicDays,
   operations: SITE.hours.operations,

@@ -4,7 +4,7 @@
     "enabled": true,
     "order": 1,
     "question": "How do I book an appointment?",
-    "answer": "Send us a message on WhatsApp at +92 335 8028888 with the doctor or department you need. Our front desk replies with a time.",
+    "answer": "Send us a message on WhatsApp at {phone} with the doctor or department you need. Our front desk replies with a time.",
     "showOnHome": true
   },
   {

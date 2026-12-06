@@ -6,7 +6,7 @@ import Icon, { WhatsAppIcon } from './Icon';
 import type { Photo as PhotoData } from '@/lib/api/types';
 import { LABELS, siteText } from '@/lib/settings';
 import { focusStyle } from '@/lib/helpers';
-import { HOSPITAL_PHONE_TEL, hospitalWhatsApp } from '@/lib/site';
+import { hospitalWhatsApp } from '@/lib/site';
 
 export function WaButton({
   href = hospitalWhatsApp(),
@@ -25,11 +25,12 @@ export function WaButton({
   );
 }
 
-export function CallButton({ className = 'btn-line' }: { className?: string }) {
+/** Secondary booking button that shows the WhatsApp number itself. Bookings are on WhatsApp only, so it opens WhatsApp. */
+export function NumberButton({ className = 'btn-line' }: { className?: string }) {
   return (
-    <a className={`btn ${className}`} href={`tel:${HOSPITAL_PHONE_TEL}`} data-track="call">
-      <Icon name="phone" />
-      <span>{siteText(LABELS.buttons.call)}</span>
+    <a className={`btn ${className}`} href={hospitalWhatsApp()} target="_blank" rel="noopener" data-track="whatsapp">
+      <WhatsAppIcon />
+      <span>{siteText(LABELS.buttons.whatsappNumber)}</span>
     </a>
   );
 }

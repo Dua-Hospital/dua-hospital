@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Contact Us: WhatsApp, phone and directions",
-    "description": "Contact Dua Hospital on WhatsApp or phone at {phone}. {address}, {landmark}."
+    "title": "Contact Us: WhatsApp booking and directions",
+    "description": "Book at {hospital} on WhatsApp at {phone}. {address}, {landmark}."
   },
   "hero": {
     "label": "Get in touch",
@@ -10,10 +10,30 @@
     "photo": "reception"
   },
   "ways": [
-    { "id": "whatsapp", "enabled": true, "order": 1, "icon": "chat", "title": "WhatsApp", "text": "The quickest way to book. Our front desk replies with a time." },
-    { "id": "phone", "enabled": true, "order": 2, "icon": "phone", "title": "Phone", "text": "{phone}" },
-    { "id": "visit", "enabled": true, "order": 3, "icon": "pin", "title": "Visit", "text": "{address}. {landmark}." },
-    { "id": "hours", "enabled": true, "order": 4, "icon": "clock", "title": "Hours", "text": "Clinics {clinicDays}, evenings. Staff with admitted patients round the clock." }
+    {
+      "id": "whatsapp",
+      "enabled": true,
+      "order": 1,
+      "icon": "chat",
+      "title": "WhatsApp {phone}",
+      "text": "Bookings are on WhatsApp only. Send us a message and our front desk replies with a time."
+    },
+    {
+      "id": "visit",
+      "enabled": true,
+      "order": 2,
+      "icon": "pin",
+      "title": "Visit",
+      "text": "{address}. {landmark}."
+    },
+    {
+      "id": "hours",
+      "enabled": true,
+      "order": 3,
+      "icon": "clock",
+      "title": "Hours",
+      "text": "Clinics {clinicDays}, evenings. Staff with admitted patients round the clock."
+    }
   ],
   "follow": {
     "enabled": true,

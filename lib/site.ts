@@ -8,8 +8,7 @@ export const SITE_URL = SITE.url;
 export const SITE_NAME = SITE.name;
 
 export const HOSPITAL_WHATSAPP = SITE.contact.whatsapp;
-export const HOSPITAL_PHONE_DISPLAY = SITE.contact.phoneDisplay;
-export const HOSPITAL_PHONE_TEL = SITE.contact.phoneTel;
+export const HOSPITAL_WHATSAPP_DISPLAY = SITE.contact.whatsappDisplay;
 export const EMERGENCY_NUMBER = SITE.contact.emergencyNumber;
 
 /** GA4 measurement ID, set in Vercel as NEXT_PUBLIC_GA_ID. Analytics stays off until it is set. */

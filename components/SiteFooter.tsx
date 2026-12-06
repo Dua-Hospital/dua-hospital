@@ -2,7 +2,7 @@ import Link from 'next/link';
 import SocialLinks from './SocialLinks';
 import { getDepartments } from '@/lib/api';
 import { LABELS, SITE, siteText } from '@/lib/settings';
-import { EMERGENCY_NUMBER, HOSPITAL_PHONE_DISPLAY, hospitalWhatsApp, mapsUrl } from '@/lib/site';
+import { EMERGENCY_NUMBER, HOSPITAL_WHATSAPP_DISPLAY, hospitalWhatsApp, mapsUrl } from '@/lib/site';
 
 export default async function SiteFooter() {
   const departments = await getDepartments();
@@ -45,10 +45,10 @@ export default async function SiteFooter() {
             <h2>{L.contact}</h2>
             <ul>
               <li>
-                {L.whatsappAndPhone}
+                {L.bookings}
                 <br />
                 <a className="em" href={hospitalWhatsApp()} target="_blank" rel="noopener" data-track="whatsapp">
-                  {HOSPITAL_PHONE_DISPLAY}
+                  WhatsApp {HOSPITAL_WHATSAPP_DISPLAY}
                 </a>
               </li>
               <li>
