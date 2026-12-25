@@ -148,7 +148,7 @@ export async function FindUs() {
           <div className="where-in">
             <h3 id="find-title">{L.title}</h3>
             <p>
-              {SITE.address.full}. {SITE.address.landmark}.
+              {SITE.address.full}.
             </p>
             <div className="ctas">
               <WaButton>{LABELS.buttons.whatsApp}</WaButton>

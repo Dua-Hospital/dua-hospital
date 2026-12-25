@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Contact Us: WhatsApp booking and directions",
-    "description": "Book at {hospital} on WhatsApp at {phone}. {address}, {landmark}."
+    "description": "Book at {hospital} on WhatsApp at {phone}. {address}."
   },
   "hero": {
     "label": "Get in touch",
@@ -24,7 +24,7 @@
       "order": 2,
       "icon": "pin",
       "title": "Visit",
-      "text": "{address}. {landmark}."
+      "text": "{address}."
     },
     {
       "id": "hours",

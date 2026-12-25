@@ -25,7 +25,7 @@ The public website of Dua Hospital, Multan. It shows who the doctors are, what t
 - The building is open 24 hours except public holidays. Admitted patients have staff around the clock. Deliveries are by appointment or as needed.
 - Outpatient (OPD) services only. No emergency service. Every page points emergencies to 1122.
 - Doctors keep their own clinic timings. Dr. Zeb: Mon–Sat, winter 5–9 PM, summer 6–10 PM. Dr. Hasan at Dua: Mon–Sat 8–9:30 PM. He also consults at Hayat Medical Center, Sat–Thu 12–5 PM.
-- Address: Pearl Plaza, Sher Shah Road, Garden Town, Multan. Near Shell petrol pump, opposite Taunsa Street.
+- Address: 5C74+2W8 Pearl Plaza, Sher Shah Road, near Shell Pump, opposite Taunsa Street, Garden Town, Multan, 66000, Pakistan.
 
 ## Capabilities and Constraints
 

@@ -5,14 +5,15 @@
   "url": "https://duahospital.pk",
   "locale": "en_PK",
   "address": {
-    "full": "Pearl Plaza, Sher Shah Road, Garden Town, Multan",
-    "street": "Pearl Plaza, Sher Shah Road, Garden Town",
+    "full": "5C74+2W8 Pearl Plaza, Sher Shah Road, near Shell Pump, opposite Taunsa Street, Garden Town, Multan, 66000, Pakistan",
+    "street": "5C74+2W8 Pearl Plaza, Sher Shah Road, near Shell Pump, opposite Taunsa Street, Garden Town",
     "short": "Pearl Plaza, Sher Shah Road",
     "area": "Garden Town",
     "city": "Multan",
     "region": "Punjab",
+    "postalCode": "66000",
     "country": "PK",
-    "landmark": "Near Shell petrol pump, opposite Taunsa Street",
+    "landmark": "Near Shell Pump, opposite Taunsa Street",
     "mapsQuery": "Dua Hospital Pearl Plaza Sher Shah Road Garden Town Multan"
   },
   "contact": {

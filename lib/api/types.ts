@@ -65,6 +65,7 @@ export interface SiteSettings {
     area: string;
     city: string;
     region: string;
+    postalCode: string;
     country: string;
     landmark: string;
     mapsQuery: string;
