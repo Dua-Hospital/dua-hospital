@@ -163,8 +163,8 @@
         "id": "dua-hospital",
         "order": 1,
         "place": "Dua Hospital",
-        "address": "First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan",
-        "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan",
+        "address": "First Floor, Pearl Plaza, Sher Shah Road, Garden Town, Multan",
+        "mapsQuery": "Dua Hospital Pearl Plaza Sher Shah Road Garden Town Multan",
         "days": "Monday to Saturday · Sunday off",
         "hours": {
           "type": "seasonal",
@@ -416,8 +416,8 @@
         "id": "dua-hospital",
         "order": 1,
         "place": "Dua Hospital",
-        "address": "First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan",
-        "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan",
+        "address": "First Floor, Pearl Plaza, Sher Shah Road, Garden Town, Multan",
+        "mapsQuery": "Dua Hospital Pearl Plaza Sher Shah Road Garden Town Multan",
         "days": "Monday to Saturday · Sunday off",
         "hours": {
           "type": "fixed",

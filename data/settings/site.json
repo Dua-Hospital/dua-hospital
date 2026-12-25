@@ -5,15 +5,15 @@
   "url": "https://duahospital.pk",
   "locale": "en_PK",
   "address": {
-    "full": "First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan",
-    "street": "First Floor, Bank Plaza, Sher Shah Road, Garden Town",
-    "short": "Bank Plaza, Sher Shah Road",
+    "full": "First Floor, Pearl Plaza, Sher Shah Road, Garden Town, Multan",
+    "street": "First Floor, Pearl Plaza, Sher Shah Road, Garden Town",
+    "short": "Pearl Plaza, Sher Shah Road",
     "area": "Garden Town",
     "city": "Multan",
     "region": "Punjab",
     "country": "PK",
     "landmark": "Near Shell petrol pump, opposite Taunsa Street",
-    "mapsQuery": "Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan"
+    "mapsQuery": "Dua Hospital Pearl Plaza Sher Shah Road Garden Town Multan"
   },
   "contact": {
     "whatsapp": "923147122944",
